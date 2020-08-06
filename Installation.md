@@ -7,5 +7,5 @@
 * Install [Node.js](https://nodejs.org/en/), then navigate to `/static` and run `npm install` to install all packages listed in package.json.
 * Run `npm run start` to package the Javascript, or run `npm run watch` if you plan on editing dependencies
 #### 4. Run Server
-* Active environment: `conda activate [myenvname]`. Navigate to your project root folder and run your server: `python.exe -m flask run` or `python.exe -m flask run` on Windows
+* Active environment: `conda activate [myenvname]`. Navigate to your project root folder and run your server: `python -m flask run` or `python.exe -m flask run` on Windows
 * The tool is by default available http://127.0.0.1:5000/ 
