@@ -1,6 +1,6 @@
 ## Lensing
 
-'Lensing' is a w-i-p branch for 'cycif_viewer' that implements lensing tooling for OpenSeaDragon.
+'Lensing' is a WIP branch for 'cycif_viewer' that implements lens tooling as an OpenSeaDragon pluging.
 
 + Lensing github: https://github.com/jessupjs/lensing
 + Lensing npm: https://www.npmjs.com/package/lensing
