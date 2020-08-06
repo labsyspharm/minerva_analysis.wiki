@@ -6,6 +6,8 @@
 
 [Usage](https://github.com/labsyspharm/cycif_viewer/wiki/Usage)
 
+[Architecture](https://github.com/labsyspharm/cycif_viewer/wiki/Architecture)
+
 [Extensions](https://github.com/labsyspharm/cycif_viewer/wiki/Extensions)
 
 * [Annotation](https://github.com/labsyspharm/cycif_viewer/wiki/Annotation)
