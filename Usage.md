@@ -1,0 +1,1 @@
+(How to interact with the basic viewer tool - from a user perspective)
