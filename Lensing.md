@@ -7,5 +7,6 @@
 + Lensing demo: https://the.andwonders.works/vcg/lensing-demo/
 
 ### Setup
-+ Clone to local from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
-+ Switch branch: `git switch lensing`
+1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
+  + or, switch to branch: `git switch lensing`
+2. Run from `readme.md` (no new packages fro branch)
