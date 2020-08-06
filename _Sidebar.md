@@ -1,4 +1,4 @@
-[Home](https://https://github.com/labsyspharm/cycif_viewer/wiki)
+[Home](https://github.com/labsyspharm/cycif_viewer/wiki)
 
 [Installation](https://github.com/labsyspharm/cycif_viewer/wiki/Installation)
 
