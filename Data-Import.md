@@ -1,1 +1,1 @@
-(how to import datasets - from a user perspective)
+To import a new dataset, start by pressing on the Upload tab in the navbar.
