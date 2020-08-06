@@ -8,5 +8,5 @@
 
 ### Setup
 1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
-  + or, switch to branch: `git switch lensing`
-2. Run from `readme.md` (no new packages fro branch)
+    + or, switch to branch: `git switch lensing`
+2. Run from `readme.md` (no new env updates)
