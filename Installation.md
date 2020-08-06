@@ -1,4 +1,3 @@
-### Install
 #### 1. Checkout Project
 `git clone https://github.com/labsyspharm/cycif_viewer.git
 #### 2. Python environment installation
