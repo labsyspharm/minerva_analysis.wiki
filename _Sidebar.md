@@ -4,7 +4,7 @@
 
 [Data Import](https://github.com/labsyspharm/cycif_viewer/wiki/Data-Import)
 
-[Rendering](https://github.com/labsyspharm/cycif_viewer/wiki/Rendering)
+[Image-Viewer](https://github.com/labsyspharm/cycif_viewer/wiki/Image-Viewer)
 
 [Extensions](https://github.com/labsyspharm/cycif_viewer/wiki/Extensions)
 
