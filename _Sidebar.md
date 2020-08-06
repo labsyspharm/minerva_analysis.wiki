@@ -1,6 +1,6 @@
 [Home](https://https://github.com/labsyspharm/cycif_viewer/wiki)
 
-[Installation](https://github.com/labsyspharm/cycif_viewer/wiki/Data-Import)
+[Installation](https://github.com/labsyspharm/cycif_viewer/wiki/Installation)
 
 [Data Import](https://github.com/labsyspharm/cycif_viewer/wiki/Data-Import)
 
