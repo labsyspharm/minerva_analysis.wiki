@@ -3,4 +3,4 @@
 * Next, once the channels and viewer are loaded, select a channel on the left
 ![](https://user-images.githubusercontent.com/3915140/89640841-6c240400-d87e-11ea-97e5-8c2ddd9a18b8.png)
 * Select up to 4 channels, coloring if necessary 
-![](https://user-images.githubusercontent.com/3915140/89641358-814d6280-d87f-11ea-8909-1b81ab93a1f8.png))
+![](https://user-images.githubusercontent.com/3915140/89641358-814d6280-d87f-11ea-8909-1b81ab93a1f8.png)
