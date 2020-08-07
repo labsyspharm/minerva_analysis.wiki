@@ -17,7 +17,7 @@ Cycif_Viewer is an openseadragon based Cellular Image Viewing and Analysis Tool.
 ├── requirements.yml
 ├── server
 ├── static
-│   ├── data
+│   └── data
 │  	├── external
 │       └─── frontend
 │  		├── src
