@@ -28,3 +28,5 @@ Cycif_Viewer is an openseadragon based Cellular Image Viewing and Analysis Tool.
 		        ├── vendor.js
 		        └── views
 ```
+* `server` contains all python backend code
+* `frontend` contains all NodeJs frontend code, which is specifically contains in `/src/js/views` for views and `/src/js/services`
