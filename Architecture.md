@@ -2,11 +2,17 @@ Cycif_Viewer is an openseadragon based Cellular Image Viewing and Analysis Tool.
 
 # Components
 
+The server delivers the imported image and feature data on demand to the client. A  restful interface offers different endpoints to the client ranging from data access to different computational tasks that are implemented in the respective extension.
+
 <img src="https://user-images.githubusercontent.com/31503434/89572284-ead55e80-d7f6-11ea-925d-82837ab61135.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 # Image Handling
 
+The viewer uses  a pyramid formats such as deepzoom split the images into different tiles. Instead of laoading the image as a whole in the browser, the client just needs to query the tiles for the current viewport and zoom level.
+
 <img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="middle" style="border: 1px solid black" width="400px" /> 
+
+To allow flexible on-demand rendering, every image channel is stored as such an image pyramid. Considering the user has activated two channels, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
 
 <img src="https://user-images.githubusercontent.com/31503434/89571017-faec3e80-d7f4-11ea-8ebc-e2aa77aeb791.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
