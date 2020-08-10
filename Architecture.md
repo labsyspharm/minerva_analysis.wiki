@@ -51,5 +51,5 @@ Considering the user has activated two channels in the front-end, tiles from the
 
 The segmentation mask is also stored and delived as tile-pyramid, similar to the image channels. This allows to color all pixels associated with a selected ID. This way, selected cells can be highlighted, or cells can be colored based on classification, clustering, or manual labelling.
 
-<img src="![image](https://user-images.githubusercontent.com/31503434/89807157-2e391100-db06-11ea-9322-8cea9de634a0.png)" align="middle" style="border: 1px solid black" width="800px" />
+<img src="https://user-images.githubusercontent.com/31503434/89807157-2e391100-db06-11ea-9322-8cea9de634a0.png" align="middle" style="border: 1px solid black" width="800px" />
 
