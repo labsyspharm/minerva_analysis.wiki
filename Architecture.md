@@ -12,7 +12,7 @@ The viewer uses pyramid formats such as deepzoom to split the images into multip
 
 <img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="middle" style="border: 1px solid black" width="400px" /> 
 
-To allow flexible on-demand rendering, every image channel is stored as individual image pyramid. Considering the user has activated two channels, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
+To allow flexible on-demand rendering, every image channel is stored as individual image pyramid. Considering the user has activated two channels in the front-end, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
 
 <img src="https://user-images.githubusercontent.com/31503434/89571017-faec3e80-d7f4-11ea-8ebc-e2aa77aeb791.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
