@@ -10,7 +10,7 @@ The server delivers the imported image and feature data on demand to the client.
 
 The viewer uses pyramid formats such as deepzoom to split the images into multiple tiles. Hence, instead of loading an image as a whole in the browser, the client just needs to query the tiles for the current viewport and zoom level.
 
-<img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="center" style="border: 1px solid black" width="400px" /> 
+<img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="center" style="border: 1px solid black" width="300px" /> 
 
 To allow flexible on-demand rendering, every image channel is stored as individual image pyramid.
 
@@ -19,6 +19,8 @@ To allow flexible on-demand rendering, every image channel is stored as individu
 # Rendering
 
 Considering the user has activated two channels in the front-end, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
+
+<img src="https://user-images.githubusercontent.com/31503434/89805451-ab16bb80-db03-11ea-834d-0fdae3fe19b2.png" align="middle" style="border: 1px solid black" width="300px" /> 
 
 ## Directory Structure
 ```
