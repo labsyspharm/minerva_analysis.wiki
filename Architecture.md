@@ -20,7 +20,8 @@ To allow flexible on-demand rendering, every image channel is stored as individu
 
 Considering the user has activated two channels in the front-end, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
 
-<img src="https://user-images.githubusercontent.com/31503434/89805451-ab16bb80-db03-11ea-834d-0fdae3fe19b2.png" align="middle" style="border: 1px solid black" width="300px" /> 
+<img src="https://user-images.githubusercontent.com/31503434/89805759-20828c00-db04-11ea-9282-f72f4ab2d2dd.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
 
 ## Directory Structure
 ```
