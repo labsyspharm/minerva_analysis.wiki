@@ -8,7 +8,7 @@ The server delivers the imported image and feature data on demand to the client.
 
 # Image Handling
 
-The viewer uses  a pyramid formats such as deepzoom split the images into different tiles. Instead of laoading the image as a whole in the browser, the client just needs to query the tiles for the current viewport and zoom level.
+The viewer uses pyramid formats such as deepzoom to split the images into multiple tiles. Instead of laoading the image as a whole in the browser, the client just needs to query the tiles for the current viewport and zoom level.
 
 <img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="middle" style="border: 1px solid black" width="400px" /> 
 
