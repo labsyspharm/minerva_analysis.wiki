@@ -6,6 +6,7 @@ An extension for ROI (region of interest) annotation.
 - Lasso Selection
 
 ## Feature Ideas (ToDo)
+- Multiple Selection Tools
 - Filter underlying data(row in csv)
 - Enrich Annotations with Content (Text, charts, etc.)
 - Save and Load Annotations
