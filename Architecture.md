@@ -18,9 +18,16 @@ To allow flexible on-demand rendering, every image channel is stored as individu
 
 # Rendering
 
+## Channel-based Rendering
 Considering the user has activated two channels in the front-end, tiles from these channels (matching the viewport and zoom level) are requested, intensity values are mapped to color,combined, and rendered.
 
 <img src="https://user-images.githubusercontent.com/31503434/89805759-20828c00-db04-11ea-9282-f72f4ab2d2dd.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+## Cell-based Rendering
+
+The segmentation mask is also stored and delived as tile-pyramid, similar to the image channels. This allows to color all pixels associated with a selected ID. This way, selected cells can be highlighted, or cells can be colored based on classification, clustering, or manual labelling.
+
+<img src="https://user-images.githubusercontent.com/31503434/89806111-9d156a80-db04-11ea-9f04-3e4057402d53.png" align="middle" style="border: 1px solid black" width="300px" />
 
 
 ## Directory Structure
