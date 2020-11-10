@@ -6,7 +6,7 @@
 + Lensing npm: https://www.npmjs.com/package/lensing
 + Lensing demo: https://the.andwonders.works/vcg/lensing-demo/
 
-<img width="100" alt="filter-none" src="https://user-images.githubusercontent.com/36556988/89808771-a1dc1d80-db08-11ea-8573-30a0fd7d2f29.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 20 49 PM" src="https://user-images.githubusercontent.com/36556988/98715362-07ce8000-2358-11eb-97d0-840f8f4a9922.png">
 
 ### Setup
 1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
@@ -14,23 +14,26 @@
 2. Run from `readme.md` (no new env updates)
 
 #### *Magnifiers*
-Standard | Fisheye<br>
-<img width="100" alt="mag-standard" src="https://user-images.githubusercontent.com/36556988/89809004-fda6a680-db08-11ea-897c-a73db5407d4b.png">
-<img width="100" alt="mag-fisheye" src="https://user-images.githubusercontent.com/36556988/89809146-275fcd80-db09-11ea-8fbc-bec83d1fcad9.png">
+Standard | Fisheye | Plateau <br>
+<img width="200" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/36556988/98715952-d4402580-2358-11eb-9870-973ed984cea3.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
 
 #### *Filters*
-Generic: Grayscale | Threshold | Gamma | Inverts <br>
-<img width="100" alt="filter-grayscale" src="https://user-images.githubusercontent.com/36556988/89809464-963d2680-db09-11ea-8c36-149c7808fcdc.png">
-<img width="100" alt="filter-threshold" src="https://user-images.githubusercontent.com/36556988/89810010-63dff900-db0a-11ea-8db3-bfab3c99e78b.png">
-<img width="100" alt="filter-gamma" src="https://user-images.githubusercontent.com/36556988/89810047-70fce800-db0a-11ea-8f6f-eceafab5451a.png">
-<img width="100" alt="filter-invert" src="https://user-images.githubusercontent.com/36556988/89810104-87a33f00-db0a-11ea-8733-b076ca5b8a8f.png">
+Generic: Grayscale | Invert | Threshold | Gamma <br>
+<img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 13 50 PM" src="https://user-images.githubusercontent.com/36556988/98716302-57fa1200-2359-11eb-9f1f-e7ffdb2825f9.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 13 11 PM" src="https://user-images.githubusercontent.com/36556988/98716227-3567f900-2359-11eb-9166-7a0fc5612b53.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 12 30 PM" src="https://user-images.githubusercontent.com/36556988/98716071-f639a800-2358-11eb-80b3-c3ec54463f13.png">
 <br>
 Context-adaptive: Sobel Edge <br>
-<img width="100" alt="filter-context_sobelEdge" src="https://user-images.githubusercontent.com/36556988/89810204-b0c3cf80-db0a-11ea-83e7-b2f45e7a4bc7.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 1 18 54 PM" src="https://user-images.githubusercontent.com/36556988/98716445-92fc4580-2359-11eb-9725-a994a8fb381c.png">
 <br>
-Data-driven: RGB <br>
-<img width="200" alt="filter-data-rGB" src="https://user-images.githubusercontent.com/36556988/89810287-d355e880-db0a-11ea-9615-9213c342d177.png">
-
+Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single Cell Intensities <br>
+<img width="200" alt="Screen Shot 2020-11-10 at 12 45 01 PM" src="https://user-images.githubusercontent.com/36556988/98711398-ecad4180-2352-11eb-97a2-0eb529b14946.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 12 50 02 PM" src="https://user-images.githubusercontent.com/36556988/98711791-70672e00-2353-11eb-821c-5497dba893d3.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 12 53 52 PM" src="https://user-images.githubusercontent.com/36556988/98712233-0bf89e80-2354-11eb-853d-3ebefa04172e.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 12 57 32 PM" src="https://user-images.githubusercontent.com/36556988/98712600-7f021500-2354-11eb-8df1-06f46167be3a.png">
 
 
 
