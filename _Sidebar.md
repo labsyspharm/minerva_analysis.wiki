@@ -12,6 +12,8 @@
 
 * [Annotation](https://github.com/labsyspharm/cycif_viewer/wiki/Annotation)
 
+* [Gating](https://github.com/labsyspharm/cycif_viewer/wiki/Gating)
+
 * [Lensing](https://github.com/labsyspharm/cycif_viewer/wiki/Lensing)
 
 * [Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
