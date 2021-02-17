@@ -4,7 +4,7 @@
 
 + Lensing github: https://github.com/jessupjs/lensing
 + Lensing npm: https://www.npmjs.com/package/lensing
-+ Lensing demo: https://the.andwonders.works/vcg/lensing-demo/
++ Lensing standalone demo: https://the.andwonders.works/vcg/lensing-demo/
 
 <img width="200" alt="Screen Shot 2020-11-10 at 1 20 49 PM" src="https://user-images.githubusercontent.com/36556988/98715362-07ce8000-2358-11eb-97d0-840f8f4a9922.png">
 
@@ -35,5 +35,44 @@ Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single 
 <img width="200" alt="Screen Shot 2020-11-10 at 12 53 52 PM" src="https://user-images.githubusercontent.com/36556988/98712233-0bf89e80-2354-11eb-853d-3ebefa04172e.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 57 32 PM" src="https://user-images.githubusercontent.com/36556988/98712600-7f021500-2354-11eb-8df1-06f46167be3a.png">
 
+#### *Keys*
 
+Lens Size
+Reduce: [
+
+Increase: ]
+
+Default: \
+
+Lens Filter
+*Up first: smart lens
+
+Previous: ⇧ [ , {
+
+Next: ⇧ ] , }
+
+None: ⇧ \ , |
+
+Lens Placement
+Toggle put-down/pick-up: p
+
+Lens Photo (WIP)
+Quick click: ⇧ p , P
+
+Lens Visibility
+Toggle visible/hidden: l
+
+Lens Shape
+Toggle visible/hidden: ⇧ l , L
+
+Lens Magnification
+Toggle modes: m
+
+Zoom Out: ,
+
+Zoom In: .
+
+No zoom: /
+
+Ruler: ;
 
