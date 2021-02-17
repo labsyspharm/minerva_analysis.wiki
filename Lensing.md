@@ -8,10 +8,16 @@
 
 <img width="200" alt="Screen Shot 2020-11-10 at 1 20 49 PM" src="https://user-images.githubusercontent.com/36556988/98715362-07ce8000-2358-11eb-97d0-840f8f4a9922.png">
 
-### Setup
+### Installation
+Download latest [release](https://github.com/labsyspharm/cycif_viewer/releases) and execute it. This will start a local server on your machine.
+Open the browser and navigate to: http://mts-lsp-l06208:8000/
+
+### Setup (for Developers)
 1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
     + or, switch to branch: `git switch lensing`
 2. Run from `readme.md` (no new env updates)
+
+### Functionality
 
 #### *Magnifiers*
 Standard | Fisheye | Plateau <br>
