@@ -19,15 +19,15 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
     + or, switch to branch: `git switch lensing`
 2. Run from [readme.md](https://github.com/labsyspharm/cycif_viewer) (no new env updates)
 
-### Functionality
+## Functionality
 
-#### *Magnifiers*
+### *Magnifiers*
 Standard | Fisheye | Plateau <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/36556988/98715952-d4402580-2358-11eb-9870-973ed984cea3.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
 
-#### *Filters*
+### *Filters*
 Generic: Grayscale | Invert | Threshold | Gamma <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 13 50 PM" src="https://user-images.githubusercontent.com/36556988/98716302-57fa1200-2359-11eb-9f1f-e7ffdb2825f9.png">
@@ -43,7 +43,7 @@ Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single 
 <img width="200" alt="Screen Shot 2020-11-10 at 12 53 52 PM" src="https://user-images.githubusercontent.com/36556988/98712233-0bf89e80-2354-11eb-853d-3ebefa04172e.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 57 32 PM" src="https://user-images.githubusercontent.com/36556988/98712600-7f021500-2354-11eb-8df1-06f46167be3a.png">
 
-#### *Keys*
+### *Keys*
 
 Lens Size
 Reduce: [
