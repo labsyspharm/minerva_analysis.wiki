@@ -1,4 +1,4 @@
-##Basic Viewer Functionalty (Master)
+## Basic Viewer Functionalty (Master)
 For additional functionality see extension branches.
 
 * Begin by selecting a dataset from the navbar
