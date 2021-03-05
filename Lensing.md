@@ -84,3 +84,5 @@ No zoom: /
 
 Ruler: ;
 
+Histosearch lens: increae sensitivity with k/reduce with j, trigger search with h
+
