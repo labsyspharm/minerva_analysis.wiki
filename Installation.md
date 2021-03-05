@@ -28,7 +28,7 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 * Run `npm run start` to package the Javascript, or run `npm run watch` if you plan on editing dependencies
 
 
-## Packaging/Bundling Code as Executable (for Developers)
+### Packaging/Bundling Code as Executable (for Developers)
 
 ##### Windows
 
