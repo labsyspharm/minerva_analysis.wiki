@@ -43,7 +43,6 @@ Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single 
 
 ### *Keys*
 
-**Lens Size**
 Reduce: [
 
 Increase: ]
@@ -58,35 +57,21 @@ Ruler: ;
 
 Default: \
 
-**Lens Filter**
+Previous lens: ⇧ [ , {
 
-Previous: ⇧ [ , {
-
-Next: ⇧ ] , }
+Next lens: ⇧ ] , }
 
 None: ⇧ \ , |
 
-**Lens Placement**
+Put-down/pick-up: p
 
-Toggle put-down/pick-up: p
+Snapshot: ⇧ d, D
 
-**Lens Photo to Annotation Panel**
-
-Quick click: ⇧ d , D
-
-**Lens Visibility**
+Lens Shape: ⇧ l, L
 
 Toggle visible/hidden: l
 
-**Lens Shape**
+Toggle mognification modes: m
 
-Toggle visible/hidden: ⇧ l , L
-
-**Lens Magnification**
-
-Toggle modes: m
-
-
-
-Histosearch lens: increae sensitivity with k/reduce with j, trigger search with h
+Histosearch lens: increase sensitivity with k/reduce with j, trigger search with h
 
