@@ -32,11 +32,11 @@ The server delivers the imported image and feature data on demand to the client.
 
 # Image Handling
 
-The viewer uses pyramid formats such as deepzoom to split the images into multiple tiles. Hence, instead of loading an image as a whole in the browser, the client just needs to query the tiles for the current viewport and zoom level.
+The viewer uses [Zarr](https://zarr.readthedocs.io/en/stable/) to crop from a layer for the respective zoom level, instead of loading an image as a whole in the browser, making it scalable for very large image data.
 
 <img src="https://user-images.githubusercontent.com/31503434/89570023-92e92880-d7f3-11ea-92f3-06d6675ed8fa.png" align="center" style="border: 1px solid black" width="300px" /> 
 
-To allow flexible on-demand rendering, every image channel is stored as individual image pyramid.
+To allow flexible on-demand rendering, every image channel is stored as individual layered image file.
 
 <img src="https://user-images.githubusercontent.com/31503434/89571017-faec3e80-d7f4-11ea-8ebc-e2aa77aeb791.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
