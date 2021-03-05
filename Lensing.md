@@ -1,5 +1,3 @@
-## Lensing
-
 Lensing is an extension for 'cycif_viewer' to allow [focus+context](https://infovis-wiki.net/wiki/Focus-plus-Context) based exploration of image channels and linked single cell data.
 
 This branch integrates our standalone WIP branch for 'cycif_viewer' that implements lens tooling as an OpenSeaDragon pluging.
