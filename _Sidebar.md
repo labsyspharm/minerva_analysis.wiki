@@ -16,5 +16,3 @@
 
 * [Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
 
-[For-Developers](https://github.com/labsyspharm/cycif_viewer/For-Developers)
-
