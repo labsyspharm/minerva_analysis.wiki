@@ -27,3 +27,17 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 * Install [Node.js](https://nodejs.org/en/), then navigate to `/cycif_viewer/client` and run `npm install` to install all packages listed in package.json.
 * Run `npm run start` to package the Javascript, or run `npm run watch` if you plan on editing dependencies
 
+### Packaging/Bundling Code as Executable (for Developers)
+
+##### Windows
+
+* Create alternative conda env without mkl: `conda create --name [name] nomkl`
+* Active environment: `conda activate [name]`
+* Run `pip install -r requirements.txt`
+* Run `package_win.bat`
+
+##### MacOS
+
+* Create env:  `conda env create -f requirements.yml`
+* Active environment: `conda activate cycif_viewer`
+* Run `bash package_mac.sh`
