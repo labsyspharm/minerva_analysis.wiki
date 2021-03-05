@@ -66,19 +66,24 @@ Next: ⇧ ] , }
 
 None: ⇧ \ , |
 
-****Lens Placement****
+**Lens Placement**
+
 Toggle put-down/pick-up: p
 
-****Lens Photo to Annotation Panel****
+**Lens Photo to Annotation Panel**
+
 Quick click: ⇧ d , D
 
 **Lens Visibility**
+
 Toggle visible/hidden: l
 
 **Lens Shape**
+
 Toggle visible/hidden: ⇧ l , L
 
 **Lens Magnification**
+
 Toggle modes: m
 
 
