@@ -1,3 +1,6 @@
+##Basic Viewer Functionalty (Master)
+For additional functionality see extension branches.
+
 * Begin by selecting a dataset from the navbar
 ![](https://user-images.githubusercontent.com/3915140/89640675-14859880-d87e-11ea-9018-f1db837d9e92.png)
 * Next, once the channels and viewer are loaded, select a channel on the left
