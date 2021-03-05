@@ -8,4 +8,4 @@ The basic version of the tool provides a set of core functionalities for large s
 
 ## Extensions
 
-The codebase (see master branch) can be extended for more specific tasks. (see Extensions).
+The codebase (see master branch) can be extended for more specific tasks. (see [Extensions](https://github.com/labsyspharm/cycif_viewer/wiki/Extensions)).
