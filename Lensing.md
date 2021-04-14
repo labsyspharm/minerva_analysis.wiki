@@ -83,7 +83,7 @@ The rich snapshot and annotation process.  (A) During close-up analysis, the use
 
 ### *Keys*
 
-The lensing features are currently steeed via keys (we are working on a user interface/button). Here is a cheat-sheet for all possible features:
+The lensing features are currently steered via keys (we are working on a user interface/button). Here is a [Lensing Keys.pdf](https://github.com/labsyspharm/cycif_viewer/files/6312246/Lensing.Keys.pdf) for all possible features:
 
 Reduce: [
 
