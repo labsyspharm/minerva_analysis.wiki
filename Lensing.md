@@ -56,9 +56,9 @@ The lens offers different image channel filters. To switch the feature press: Pr
 
 Generic: Single Channel| Multi-Channel | Splitscreen 
 
-<img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740117-8c626780-9d17-11eb-8b45-fb54b85d8cbb.png">
+<img height="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740117-8c626780-9d17-11eb-8b45-fb54b85d8cbb.png">
 
-<img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740522-ecf1a480-9d17-11eb-957e-1948eff2338d.png">
+<img height="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740522-ecf1a480-9d17-11eb-957e-1948eff2338d.png">
 
 ### *Single-Cell Features*
 
