@@ -34,6 +34,10 @@ Standard | Fisheye | Plateau <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
 
+The lens shape can be changed by pressing "⇧ l".
+
+<img width="200" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114738685-32ad6d80-9d16-11eb-9e2d-6128d9ab7730.png">
+
 ### *Image Channel Filters*
 
 The lens offers different channel filters. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
