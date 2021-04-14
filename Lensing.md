@@ -42,11 +42,11 @@ The lens shape can be changed by pressing "⇧ l".
 The lens offers different image filters. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
 
 Generic: Grayscale | Invert | Threshold | Gamma | Context-adaptive: Sobel Edge<br>
-<img width="160" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
-<img width="160" alt="Screen Shot 2020-11-10 at 1 13 50 PM" src="https://user-images.githubusercontent.com/36556988/98716302-57fa1200-2359-11eb-9f1f-e7ffdb2825f9.png">
-<img width="160" alt="Screen Shot 2020-11-10 at 1 13 11 PM" src="https://user-images.githubusercontent.com/36556988/98716227-3567f900-2359-11eb-9166-7a0fc5612b53.png">
-<img width="160" alt="Screen Shot 2020-11-10 at 1 12 30 PM" src="https://user-images.githubusercontent.com/36556988/98716071-f639a800-2358-11eb-80b3-c3ec54463f13.png">
-<img width="160" alt="Screen Shot 2020-11-10 at 1 18 54 PM" src="https://user-images.githubusercontent.com/36556988/98716445-92fc4580-2359-11eb-9725-a994a8fb381c.png">
+<img width="170" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
+<img width="170" alt="Screen Shot 2020-11-10 at 1 13 50 PM" src="https://user-images.githubusercontent.com/36556988/98716302-57fa1200-2359-11eb-9f1f-e7ffdb2825f9.png">
+<img width="170" alt="Screen Shot 2020-11-10 at 1 13 11 PM" src="https://user-images.githubusercontent.com/36556988/98716227-3567f900-2359-11eb-9166-7a0fc5612b53.png">
+<img width="170" alt="Screen Shot 2020-11-10 at 1 12 30 PM" src="https://user-images.githubusercontent.com/36556988/98716071-f639a800-2358-11eb-80b3-c3ec54463f13.png">
+<img width="170" alt="Screen Shot 2020-11-10 at 1 18 54 PM" src="https://user-images.githubusercontent.com/36556988/98716445-92fc4580-2359-11eb-9725-a994a8fb381c.png">
 <br>
 
 ### *Image Channel Filters*
