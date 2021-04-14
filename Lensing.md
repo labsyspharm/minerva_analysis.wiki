@@ -34,9 +34,9 @@ Standard | Fisheye | Plateau <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
 
-### *Lens Features*
+### *Image Channel Filters*
 
-The lens offers different lens features. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
+The lens offers different channel filters. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
 
 Generic: Grayscale | Invert | Threshold | Gamma <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
@@ -47,6 +47,11 @@ Generic: Grayscale | Invert | Threshold | Gamma <br>
 Context-adaptive: Sobel Edge <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 18 54 PM" src="https://user-images.githubusercontent.com/36556988/98716445-92fc4580-2359-11eb-9725-a994a8fb381c.png">
 <br>
+
+### *Single-Cell Features*
+
+The lens offers different single-cell features, linking extracted single-cell statistics with the image space. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
+
 Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single Cell Intensities <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 12 45 01 PM" src="https://user-images.githubusercontent.com/36556988/98711398-ecad4180-2352-11eb-97a2-0eb529b14946.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 50 02 PM" src="https://user-images.githubusercontent.com/36556988/98711791-70672e00-2353-11eb-821c-5497dba893d3.png">
