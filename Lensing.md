@@ -58,7 +58,7 @@ The lens offers different single-cell features, linking extracted single-cell st
 
 Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single Cell Intensities <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 12 45 01 PM" src="https://user-images.githubusercontent.com/36556988/98711398-ecad4180-2352-11eb-97a2-0eb529b14946.png">
-<img width="200" alt="Screen Shot 2020-11-10 at 12 50 02 PM" src="https://user-images.githubusercontent.com/36556988/98711791-70672e00-2353-11eb-821c-5497dba893d3.png">
+<img width="200" alt="Screen Shot 2020-11-10 at 12 50 02 PM" src="https://user-images.githubusercontent.com/31503434/114739234-b4050000-9d16-11eb-8a00-db867aa1ae52.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 53 52 PM" src="https://user-images.githubusercontent.com/36556988/98712233-0bf89e80-2354-11eb-853d-3ebefa04172e.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 57 32 PM" src="https://user-images.githubusercontent.com/36556988/98712600-7f021500-2354-11eb-8df1-06f46167be3a.png">
 
