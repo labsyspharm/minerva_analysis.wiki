@@ -30,9 +30,9 @@ Different settings can be used to magnify the lens area.
 To magnify press "." to zoom out press ",". To switch the magifier press "m".
 
 Standard | Fisheye | Plateau <br>
-<img width="200" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114736220-e95c1e80-9d13-11eb-9ace-af9b81d72d9a.png">
-<img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/31503434/114739234-b4050000-9d16-11eb-8a00-db867aa1ae52.png">
-<img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
+
+![image](https://user-images.githubusercontent.com/31503434/114742468-c6cd0400-9d19-11eb-88e8-428322be0feb.png)
+
 
 The lens shape can be changed by pressing "⇧ l".
 
