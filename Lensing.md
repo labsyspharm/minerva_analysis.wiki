@@ -31,8 +31,7 @@ To magnify press "." to zoom out press ",". To switch the magifier press "m".
 
 Standard | Fisheye | Plateau <br>
 
-![image](https://user-images.githubusercontent.com/31503434/114742468-c6cd0400-9d19-11eb-88e8-428322be0feb.png)
-
+<img width="600" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114742468-c6cd0400-9d19-11eb-88e8-428322be0feb.png">
 
 The lens shape can be changed by pressing "⇧ l".
 
