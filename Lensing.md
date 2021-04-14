@@ -25,7 +25,7 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 ### *Magnifiers*
 
-Different featues can be used to magnify the lens area. 
+Different settings can be used to magnify the lens area. 
 
 To magnify press "." to zoom out press ",". To switch the magifier press "m".
 
@@ -34,7 +34,10 @@ Standard | Fisheye | Plateau <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 08 07 PM" src="https://user-images.githubusercontent.com/36556988/98715629-6bf14400-2358-11eb-9f9c-33f22092a625.png">
 
-### *Filters*
+### *Lens Features*
+
+The lens offers different lens features. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
+
 Generic: Grayscale | Invert | Threshold | Gamma <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/36556988/98716334-66482e00-2359-11eb-8afe-3f50739ce183.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 13 50 PM" src="https://user-images.githubusercontent.com/36556988/98716302-57fa1200-2359-11eb-9f1f-e7ffdb2825f9.png">
