@@ -113,7 +113,7 @@ Lens Shape: ⇧ l, L
 
 Toggle visible/hidden: l
 
-Toggle mognification modes: m
+Toggle magnification modes: m
 
 Histosearch lens: increase sensitivity with k/reduce with j, trigger search with h, delete current selection with x.
 
