@@ -58,6 +58,10 @@ Data-driven: Segmentation Mask | Channel View | Multi Cell Intensities | Single 
 <img width="200" alt="Screen Shot 2020-11-10 at 12 53 52 PM" src="https://user-images.githubusercontent.com/36556988/98712233-0bf89e80-2354-11eb-853d-3ebefa04172e.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 12 57 32 PM" src="https://user-images.githubusercontent.com/36556988/98712600-7f021500-2354-11eb-8df1-06f46167be3a.png">
 
+### *Snapshots and Annotations*
+
+For a region of innterest (ROI) a snapshots can be taken by pressing "⇧ d". The taken snapshot then appears in the Dotter panel on the right side of the tool. Here it can be annotated, filtered by keyword, and stored and loaded frmo a database. Along with the ROI boundaries, underlyging cell ids, active image channels, and color settings are stored with the snapshot, allowing to recover the settings. By clicking on the snapshot in the Dotter pannel the image viewer pans and zooms to the respective region. The user can change the ROI by clicking on the ROI icon, which restores the lens with its settings.
+
 ### *Keys*
 
 Reduce: [
