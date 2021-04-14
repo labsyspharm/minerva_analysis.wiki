@@ -83,6 +83,8 @@ The rich snapshot and annotation process.  (A) During close-up analysis, the use
 
 ### *Keys*
 
+The lensing features are currently steeed via keys (we are working on a user interface/button). Here is a cheat-sheet for all possible features:
+
 Reduce: [
 
 Increase: ]
