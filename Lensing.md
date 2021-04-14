@@ -115,5 +115,5 @@ Toggle visible/hidden: l
 
 Toggle mognification modes: m
 
-Histosearch lens: increase sensitivity with k/reduce with j, trigger search with h
+Histosearch lens: increase sensitivity with k/reduce with j, trigger search with h, delete current selection with x.
 
