@@ -7,7 +7,9 @@ Focus+Context based Exploration, Close Up ROI Analysis, and Annotation.
 <img width="500" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114732303-67b6c180-9d10-11eb-99d9-394c1b8a51a4.png">
 
 ## [Gating](https://github.com/labsyspharm/cycif_viewer/wiki/Gating)
+Visual Feedback for Setting Channel Gates and Filtering Single-Cell Data.
 <img width="500" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114749939-748fe100-9d21-11eb-95c2-c4524d1ab42a.png">    
 
 ## [Spatial Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
+Spatial Analysis to Expore, Search, Confirm, and Compare Cell-Cell Interaction Patterns.
 <img width="500" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114748057-7fe20d00-9d1f-11eb-8fa2-13dffa35133b.png">
