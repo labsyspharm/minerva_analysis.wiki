@@ -1,3 +1,5 @@
+Outdated.
+
 * Checkout the `neighborhood` branch (`git checkout neighborhood`), and build and run the project
 * Right click on a cell to open the Cell Info panel.
 ![](https://user-images.githubusercontent.com/3915140/89681433-f0987600-d8c2-11ea-8592-3577ccab3ce4.png)
