@@ -24,6 +24,9 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 ## Functionality
 
 ### *Magnifiers*
+
+Different featues can be used to magnify the lens area. To magnify press "." to zoom out press ",". To switch the magifier press "m".
+
 Standard | Fisheye | Plateau <br>
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/36556988/98715952-d4402580-2358-11eb-9870-973ed984cea3.png">
 <img width="200" alt="Screen Shot 2020-11-10 at 1 03 59 PM" src="https://user-images.githubusercontent.com/36556988/98715519-46fcd100-2358-11eb-84d1-055850a7e636.png">
