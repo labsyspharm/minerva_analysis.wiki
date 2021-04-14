@@ -60,6 +60,10 @@ Generic: Single Channel| Multi-Channel | Splitscreen
 
 <img height="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740522-ecf1a480-9d17-11eb-957e-1948eff2338d.png">
 
+<img height="200" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740902-478b0080-9d18-11eb-9882-3d40e7e6383d.png">
+
+
+
 ### *Single-Cell Features*
 
 The lens offers different single-cell features, linking extracted single-cell statistics with the image space. To switch the feature press: Previous lens: "⇧ [" // Next lens: "⇧ ]"
