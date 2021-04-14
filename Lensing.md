@@ -55,11 +55,11 @@ The lens offers different image channel filters. To switch the feature press: Pr
 
 Generic: Single Channel| Multi-Channel | Splitscreen 
 
-<img width="266" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740117-8c626780-9d17-11eb-8b45-fb54b85d8cbb.png">
+<img width="246" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740117-8c626780-9d17-11eb-8b45-fb54b85d8cbb.png">
 
 <img width="300" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740522-ecf1a480-9d17-11eb-957e-1948eff2338d.png">
 
-<img width="320" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740902-478b0080-9d18-11eb-9882-3d40e7e6383d.png">
+<img width="340" alt="Screen Shot 2020-11-10 at 1 14 30 PM" src="https://user-images.githubusercontent.com/31503434/114740902-478b0080-9d18-11eb-9882-3d40e7e6383d.png">
 
 
 
