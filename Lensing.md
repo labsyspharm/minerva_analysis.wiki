@@ -1,7 +1,7 @@
 Lensing is an extension for 'cycif_viewer' to allow [focus+context](https://infovis-wiki.net/wiki/Focus-plus-Context) based exploration of image channels and linked single cell data.
 
 ![image](https://user-images.githubusercontent.com/31503434/114732303-67b6c180-9d10-11eb-99d9-394c1b8a51a4.png)
-The extension offers (A) Channel & color selection for multi-channel rendering.  (B) A WebGL-based viewer capableof rendering 100+GB sized high-plexed and high-resolution (≥30k×30k) image data in real-time. (C) Interactive lensing forclose-up analysis - the lens shows a multi-channel immune setting that is different from the global context highlighting basic tissuecomposition. (D) Dotter panel - stores and organizes snapshots of annotated ROIs to filter, restore, navigate to the image location.
+The extension offers (A) Channel & color selection for multi-channel rendering.  (B) A WebGL-based viewer capable of rendering 100+GB sized high-plexed and high-resolution (≥30k×30k) image data in real-time. (C) Interactive lensing forclose-up analysis - the lens shows a multi-channel immune setting that is different from the global context highlighting basic tissue composition. (D) Dotter panel - stores and organizes snapshots of annotated ROIs to filter, restore, navigate to the image location.
 
 
 This branch integrates our standalone WIP branch for 'cycif_viewer' that implements lens tooling as an OpenSeaDragon pluging.
