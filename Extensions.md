@@ -3,6 +3,7 @@ The cycif viewer core is currently used in three extensions. [Lensing](https://g
 
 
 ## [Lensing](https://github.com/labsyspharm/cycif_viewer/wiki/Lensing)
+Focus+Context based Exploration, Close Up ROI Analysis, and Annotation.
 <img width="500" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114732303-67b6c180-9d10-11eb-99d9-394c1b8a51a4.png">
 
 ## [Gating](https://github.com/labsyspharm/cycif_viewer/wiki/Gating)
