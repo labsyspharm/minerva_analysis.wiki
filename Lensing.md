@@ -75,7 +75,11 @@ Data-driven: Segmentation Mask | Cell Types | Single Cell istribution - Histogra
 
 ### *Snapshots and Annotations*
 
-For a region of innterest (ROI) a snapshots can be taken by pressing "⇧ d". The taken snapshot then appears in the Dotter panel on the right side of the tool. Here it can be annotated, filtered by keyword, and stored and loaded frmo a database. Along with the ROI boundaries, underlyging cell ids, active image channels, and color settings are stored with the snapshot, allowing to recover the settings. By clicking on the snapshot in the Dotter pannel the image viewer pans and zooms to the respective region. The user can change the ROI by clicking on the ROI icon, which restores the lens with its settings.
+For a region of innterest (ROI) a snapshots can be taken by pressing "⇧ d". The taken snapshot then appears in the Dotter panel on the right side of the tool.
+
+![image](https://user-images.githubusercontent.com/31503434/114743000-3fcc5b80-9d1a-11eb-8c09-035bc501ba3f.png)
+
+The rich snapshot and annotation process.  (A) During close-up analysis, the user focuses on an ROI and takes a snapshot.  (B) Thesnapshot is annotated with title and description. (C) The Dotter panel links snapshots to the image space (left). Lens-settings such as channel combination and colors are preserved. (D) Annotated regions can bereactivatedas lenses to explore further or fine-tune.
 
 ### *Keys*
 
