@@ -79,7 +79,7 @@ For a region of innterest (ROI) a snapshots can be taken by pressing "⇧ d". Th
 
 ![image](https://user-images.githubusercontent.com/31503434/114743000-3fcc5b80-9d1a-11eb-8c09-035bc501ba3f.png)
 
-The rich snapshot and annotation process.  (A) During close-up analysis, the user focuses on an ROI and takes a snapshot.  (B) Thesnapshot is annotated with title and description. (C) The Dotter panel links snapshots to the image space (left). Lens-settings such as channel combination and colors are preserved. (D) Annotated regions can bereactivatedas lenses to explore further or fine-tune.
+The rich snapshot and annotation process.  (A) During close-up analysis, the user focuses on an ROI and takes a snapshot.  (B) The snapshot is annotated with title and description and saved to a database. (C) The Dotter panel links snapshots to the image space (left). Lens-settings such as channel combination and colors are preserved. (D) Annotated regions can be reactivated as lenses to explore further or fine-tune.
 
 ### *Keys*
 
