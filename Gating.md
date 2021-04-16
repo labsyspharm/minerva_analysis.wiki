@@ -21,13 +21,19 @@ Select channel for gating under 'CSV Gating' and use slider to filter segmented 
 
 ![Screen Shot 2021-04-15 at 10 05 58 PM](https://user-images.githubusercontent.com/51902642/114962930-a5fbd000-9e39-11eb-886d-3e3d2004a2b6.png)
 
-Viewing channels for DNA1 (blue) and CD7 (red). Gating for cells with high intensity of CD7.
+**Viewing channels for DNA1 (blue) and CD7 (red). Gating for cells with high intensity in CD7 channel.**
 
 ### *Multiple Channels*
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
 
+![Screen Shot 2021-04-15 at 10 06 29 PM](https://user-images.githubusercontent.com/51902642/114963104-fffc9580-9e39-11eb-85ba-dabc027c9071.png)
+
+**Viewing and gating DNA1 (blue) and CD7 (red) channels. Centroids indicate selected cells for each channel.
+
 ### *Download Gating Info*
 
 Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections for the segmented cells.
+
+![Screen Shot 2021-04-15 at 10 07 12 PM](https://user-images.githubusercontent.com/51902642/114963294-6c779480-9e3a-11eb-93ef-7d858e9cc407.png)
 
