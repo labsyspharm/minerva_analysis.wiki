@@ -35,5 +35,5 @@ Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mo
 
 Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections of segmented cells.
 
-![Screen Shot 2021-04-15 at 10 07 12 PM](https://user-images.githubusercontent.com/51902642/114963294-6c779480-9e3a-11eb-93ef-7d858e9cc407.png)
+![Screen Shot 2021-04-15 at 10 07 12 PM copy](https://user-images.githubusercontent.com/51902642/114963935-c75dbb80-9e3b-11eb-9859-df25d7b5275e.png)
 
