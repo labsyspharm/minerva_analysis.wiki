@@ -1,16 +1,29 @@
-### Installation
+Gating is an extension for 'cycif_viewer' that enables filtering of selected image channels based on the channel's intensity value range. Users can visualize the subset of segmented cells that are selected based on the channel filters and export the list to a csv file.
+
+<img width="700" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114749939-748fe100-9d21-11eb-95c2-c4524d1ab42a.png">  
+
+## Installation
+
+### For End Users
 Download latest [release](https://github.com/labsyspharm/cycif_viewer/releases) and execute it. This will start a local server on your machine.
 Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
+### For Developers
+1. Clone locally from Github: `git clone -b gating git@github.com:labsyspharm/cycif_viewer.git`
+    + or, switch to branch: `git switch gating`
+2. Run from [readme.md](https://github.com/labsyspharm/cycif_viewer) (no new env updates)
 
-### Functionality
-<img width="700" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114749939-748fe100-9d21-11eb-95c2-c4524d1ab42a.png">   
+## Functionality
 
-..1 sentence about what the tool is for
+### *Channel Gating*
 
-..1 sentence+figure about gating and image boundaries
+Select channel for gating under 'CSV Gating' and use slider to filter segmented cells by intensity range.
 
-..1 sentecne+figure about gating multiple channels and how the dots in the cells help
+### *Multiple Channels*
 
-..1 sentence+figure about downloading gate ranges and gated csv file.
+Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
+
+### *Download Gating Info*
+
+Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections for the segmented cells.
 
