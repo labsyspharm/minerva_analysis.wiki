@@ -19,6 +19,10 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 Select channel for gating under 'CSV Gating' and use slider to filter segmented cells by intensity range.
 
+![Screen Shot 2021-04-15 at 10 05 58 PM](https://user-images.githubusercontent.com/51902642/114962930-a5fbd000-9e39-11eb-886d-3e3d2004a2b6.png)
+
+Viewing channels for DNA1 (blue) and CD7 (red). Gating for cells with high intensity of CD7.
+
 ### *Multiple Channels*
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
