@@ -1,9 +1,4 @@
-Outdated.
+Spatial neighborhood analysis tool for single-cell imaging data.
 
-* Checkout the `neighborhood` branch (`git checkout neighborhood`), and build and run the project
-* Right click on a cell to open the Cell Info panel.
-![](https://user-images.githubusercontent.com/3915140/89681433-f0987600-d8c2-11ea-8592-3577ccab3ce4.png)
-* Select a query radius
-![](https://user-images.githubusercontent.com/3915140/89681563-2f2e3080-d8c3-11ea-82f0-aedbbc2c8ed8.png)
-* Press `Display Neighborhood` to view the neighborhood
-![](https://user-images.githubusercontent.com/3915140/89681655-571d9400-d8c3-11ea-8756-c1252343883b.png)
+![](https://user-images.githubusercontent.com/3915140/114956146-46e38e80-9e2c-11eb-9f5d-cf34ea676b0c.png)
+This visual analytics approach to spatial neighborhood analysis in pathology imaging includes (a), a scalable and interactive image viewer, enabling interaction with the pathology image directly, with the segmentation outlines of relevant spatial neighborhoods superimposed on the image and(b), colored with the phenotype legend. (c) Different marker channels can be turned on and pseudocolored to add information to the image. (d)The cellular makeup of the selected neighborhood is visualized in the neighborhood composition space, as is(e), the position of this selection in an embedded version of the neighborhoods in the neighborhood embedding space. (f), Identified neighborhood clusters are saved to a database and users can edit, label, delete, and add new selections to this list as they go through their analysis workflow.
