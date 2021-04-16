@@ -5,11 +5,8 @@ This visual analytics approach to spatial neighborhood analysis in pathology ima
 
 Features:
 * ROI exploration of spatial neighborhoods in tissue imaging
-https://user-images.githubusercontent.com/3915140/114956753-8494e700-9e2d-11eb-9365-9ff85dc09824.png
-* Find similar spatial neighborhoods based on ROI
-https://user-images.githubusercontent.com/3915140/114956758-85c61400-9e2d-11eb-90d0-dd6a89c4c2e2.png
-* Find spatial neighborhoods based on cell-cell interactions present
-https://user-images.githubusercontent.com/3915140/114956751-83fc5080-9e2d-11eb-9714-9ba9c34b5c48.png
-* More to come!
+![](https://user-images.githubusercontent.com/3915140/114956753-8494e700-9e2d-11eb-9365-9ff85dc09824.png)* Find similar spatial neighborhoods based on ROI
+![](https://user-images.githubusercontent.com/3915140/114956758-85c61400-9e2d-11eb-90d0-dd6a89c4c2e2.png)* Find spatial neighborhoods based on cell-cell interactions present
+![](https://user-images.githubusercontent.com/3915140/114956751-83fc5080-9e2d-11eb-9714-9ba9c34b5c48.png)* More to come!
 
 This extension is still in development.
