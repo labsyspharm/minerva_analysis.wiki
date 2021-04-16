@@ -29,7 +29,7 @@ Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mo
 
 ![Screen Shot 2021-04-15 at 10 06 29 PM](https://user-images.githubusercontent.com/51902642/114963104-fffc9580-9e39-11eb-85ba-dabc027c9071.png)
 
-**Viewing and gating DNA1 (blue) and CD7 (red) channels. Centroids indicate selected cells for each channel.
+**Viewing and gating DNA1 (blue) and CD7 (red) channels. Centroids indicate selected cells for each channel.**
 
 ### *Download Gating Info*
 
