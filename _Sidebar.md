@@ -12,7 +12,7 @@
 
 * [Gating](https://github.com/labsyspharm/cycif_viewer/wiki/Gating)
 
-* [Lensing](https://github.com/labsyspharm/cycif_viewer/wiki/Lensing)
+* [Lensing](https://github.com/labsyspharm/cycif_viewer/wiki/Scope2Screen)
 
 * [Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
 
