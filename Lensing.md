@@ -1,10 +1,10 @@
-Lensing is an extension for 'cycif_viewer' to allow [focus+context](https://infovis-wiki.net/wiki/Focus-plus-Context) based exploration of image channels and linked single cell data.
+Scope2Screen is an extension for 'cycif_viewer' to allow [focus+context](https://infovis-wiki.net/wiki/Focus-plus-Context) based exploration of image channels and linked single cell data.
 
 ![image](https://user-images.githubusercontent.com/31503434/114732303-67b6c180-9d10-11eb-99d9-394c1b8a51a4.png)
 The extension offers (A) Channel & color selection for multi-channel rendering.  (B) A WebGL-based viewer capable of rendering 100+GB sized high-plexed and high-resolution (≥30k×30k) image data in real-time. (C) Interactive lensing forclose-up analysis - the lens shows a multi-channel immune setting that is different from the global context highlighting basic tissue composition. (D) Dotter panel - stores and organizes snapshots of annotated ROIs to filter, restore, navigate to the image location.
 
 The code is available in our lensing-branch of cycif_viewer:
-+ Scope2Screen: https://github.com/labsyspharm/cycif_viewer/tree/lensing-webgl
++ Scope2Screen: https://github.com/labsyspharm/minerva_analysis/tree/scope2screen
 
 This branch integrates our standalone WIP branch for 'cycif_viewer' that implements and customizes lens tooling as an OpenSeaDragon pluging.
 
@@ -15,13 +15,13 @@ This branch integrates our standalone WIP branch for 'cycif_viewer' that impleme
 ## Installation
 
 ### For End Users
-Download latest [release](https://github.com/labsyspharm/cycif_viewer/releases) and execute it. This will start a local server on your machine.
+Download latest [release](https://github.com/labsyspharm/minerva_analysis/releases) and execute it. This will start a local server on your machine.
 Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 ### For Developers
-1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/cycif_viewer.git`
+1. Clone locally from Github: `git clone -b lensing git@github.com:labsyspharm/minerva_analysis.git`
     + or, switch to branch: `git switch lensing`
-2. Run from [readme.md](https://github.com/labsyspharm/cycif_viewer) (no new env updates)
+2. Run from [readme.md](https://github.com/labsyspharm/minerva_analysis) (no new env updates)
 
 ## Functionality
 
