@@ -6,7 +6,7 @@ The extension offers (A) Channel & color selection for multi-channel rendering. 
 The code is available in our lensing-branch of cycif_viewer:
 + Scope2Screen: https://github.com/labsyspharm/minerva_analysis/tree/scope2screen
 
-This branch integrates our standalone WIP branch for 'cycif_viewer' that implements and customizes lens tooling as an OpenSeaDragon pluging.
+This branch integrates our standalone WIP branch for 'minerva_anaysis' that implements and customizes lens tooling as an OpenSeaDragon pluging.
 
 + Lensing github: https://github.com/jessupjs/lensing
 + Lensing npm: https://www.npmjs.com/package/lensing
