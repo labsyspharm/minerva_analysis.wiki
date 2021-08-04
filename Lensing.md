@@ -4,7 +4,7 @@ Lensing is an extension for 'cycif_viewer' to allow [focus+context](https://info
 The extension offers (A) Channel & color selection for multi-channel rendering.  (B) A WebGL-based viewer capable of rendering 100+GB sized high-plexed and high-resolution (≥30k×30k) image data in real-time. (C) Interactive lensing forclose-up analysis - the lens shows a multi-channel immune setting that is different from the global context highlighting basic tissue composition. (D) Dotter panel - stores and organizes snapshots of annotated ROIs to filter, restore, navigate to the image location.
 
 
-This branch integrates our standalone WIP branch for 'cycif_viewer' that implements lens tooling as an OpenSeaDragon pluging.
+This branch (https://github.com/labsyspharm/cycif_viewer/tree/lensing-webgl) integrates our standalone WIP branch for 'cycif_viewer' that implements lens tooling as an OpenSeaDragon pluging.
 
 + Lensing github: https://github.com/jessupjs/lensing
 + Lensing npm: https://www.npmjs.com/package/lensing
