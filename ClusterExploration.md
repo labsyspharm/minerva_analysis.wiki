@@ -13,11 +13,11 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 2. Run from [readme.md](https://github.com/labsyspharm/minerva_anaysis) (no new env updates)
 
 
-## Data:
+## Data
 The main CSV file should include a column for cell type or cluster membership as int and x and y position data for the projection/embedding.
 An additional cell type CSV file can hold more precise information about the cluster (names, etc.) 
 
-## Tips:
+## Tips
 * Hold shift to lasso select from either of the two spaces and drag.
 * Click on the colored square in the legend to select all cells of that type in both spaces
 * Nuclei Mask is better than cell mask as it obscures less.
