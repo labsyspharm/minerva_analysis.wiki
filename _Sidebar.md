@@ -14,5 +14,7 @@
 
 * [Scope2Screen](https://github.com/labsyspharm/cycif_viewer/wiki/Scope2Screen)
 
+* [ClusterExploration](https://github.com/labsyspharm/cycif_viewer/wiki/ClusterExploration)
+
 * [Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
 
