@@ -14,7 +14,7 @@
 
 * [Scope2Screen](https://github.com/labsyspharm/minerva_analysis/wiki/Scope2Screen)
 
-* [ClusterExploration](https://github.com/labsyspharm/minerva_analysis/wiki/CellTypeExploration)
+* [ClusterExploration](https://github.com/labsyspharm/minerva_analysis/wiki/ClusterExploration)
 
 * [Neighborhood Analysis](https://github.com/labsyspharm/minerva_analysis/wiki/Neighborhood-Analysis)
 
