@@ -1,20 +1,20 @@
-[Home](https://github.com/labsyspharm/cycif_viewer/wiki)
+[Home](https://github.com/labsyspharm/minerva_analysis/wiki)
 
-[Installation](https://github.com/labsyspharm/cycif_viewer/wiki/Installation)
+[Installation](https://github.com/labsyspharm/minerva_analysis/wiki/Installation)
 
-[Data Import](https://github.com/labsyspharm/cycif_viewer/wiki/Data-Import)
+[Data Import](https://github.com/labsyspharm/minerva_analysis/wiki/Data-Import)
 
-[Usage](https://github.com/labsyspharm/cycif_viewer/wiki/Usage)
+[Usage](https://github.com/labsyspharm/minerva_analysis/wiki/Usage)
 
-[Architecture](https://github.com/labsyspharm/cycif_viewer/wiki/Architecture)
+[Architecture](https://github.com/labsyspharm/minerva_analysis/wiki/Architecture)
 
-[Extensions](https://github.com/labsyspharm/cycif_viewer/wiki/Extensions)
+[Extensions](https://github.com/labsyspharm/minerva_analysis/wiki/Extensions)
 
-* [Gating](https://github.com/labsyspharm/cycif_viewer/wiki/Gating)
+* [Gating](https://github.com/labsyspharm/minerva_analysis/wiki/Gating)
 
-* [Scope2Screen](https://github.com/labsyspharm/cycif_viewer/wiki/Scope2Screen)
+* [Scope2Screen](https://github.com/labsyspharm/minerva_analysis/wiki/Scope2Screen)
 
-* [ClusterExploration](https://github.com/labsyspharm/cycif_viewer/wiki/ClusterExploration)
+* [ClusterExploration](https://github.com/labsyspharm/minerva_analysis/wiki/ClusterExploration)
 
-* [Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
+* [Neighborhood Analysis](https://github.com/labsyspharm/minerva_analysis/wiki/Neighborhood-Analysis)
 
