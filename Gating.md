@@ -5,13 +5,13 @@ Gating is an extension for 'cycif_viewer' that enables filtering of selected ima
 ## Installation
 
 ### For End Users
-Download latest [release](https://github.com/labsyspharm/cycif_viewer/releases) and execute it. This will start a local server on your machine.
+Download latest [release](https://github.com/labsyspharm/minerva_analysis/releases) and execute it. This will start a local server on your machine.
 Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 ### For Developers
-1. Clone locally from Github: `git clone -b gating git@github.com:labsyspharm/cycif_viewer.git`
+1. Clone locally from Github: `git clone -b gating git@github.com:labsyspharm/minerva_analysis.git`
     + or, switch to branch: `git switch gating`
-2. Run from [readme.md](https://github.com/labsyspharm/cycif_viewer) (no new env updates)
+2. Run from [readme.md](https://github.com/labsyspharm/minerva_analysis) (no new env updates)
 
 ## Functionality
 
