@@ -14,8 +14,7 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 
 ## Data
-The main CSV file should include a column for cell type or cluster membership as int and x and y position data for the projection/embedding.
-An additional cell type CSV file can hold more precise information about the cluster (names, etc.) 
+Beyond the standard imaging data, we expect the embedding as a 3 or 4 column csv in the order `cellId, x, y, clusterId(optional)`, and **optionally**, a file in the "Cell Type File" field that is a csv with 2 columns, `clusterId, clusterName` which maps the id to a string describing the cluster.
 
 ## Tips
 * Hold shift to lasso select from either of the two spaces and drag.
