@@ -12,7 +12,7 @@ To import a dataset, follow the [import instructions](https://github.com/labsysp
 * Create env:  `conda env create -f requirements.yml`
 
 ##### Activate Environment
-* Active environment: `conda activate cycif_viewer`
+* Active environment: `conda activate minerva_analysis`
 
 
 ##### Start the Server
@@ -25,7 +25,7 @@ To import a dataset, follow the [import instructions](https://github.com/labsysp
 
 #### (4. Node.js installation and packages)
   This step is only needed when you plan to edit js code. The codebase already included bundled js files.
-* Install [Node.js](https://nodejs.org/en/), then navigate to `/cycif_viewer/client` and run `npm install` to install all packages listed in package.json.
+* Install [Node.js](https://nodejs.org/en/), then navigate to `/minerva_analysis/client` and run `npm install` to install all packages listed in package.json.
 * Run `npm run start` to package the Javascript, or run `npm run watch` if you plan on editing dependencies
 
 ### Packaging/Bundling Code as Executable (for Developers)
@@ -40,5 +40,5 @@ To import a dataset, follow the [import instructions](https://github.com/labsysp
 ##### MacOS
 
 * Create env:  `conda env create -f requirements.yml`
-* Active environment: `conda activate cycif_viewer`
+* Active environment: `conda activate minerva_analysis`
 * Run `bash package_mac.sh`
