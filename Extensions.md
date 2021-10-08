@@ -13,3 +13,9 @@ Visual Feedback for Setting Channel Gates and Filtering Single-Cell Data.
 ## [Spatial Neighborhood Analysis](https://github.com/labsyspharm/cycif_viewer/wiki/Neighborhood-Analysis)
 Spatial Analysis to Expore, Search, Confirm, and Compare Cell-Cell Interaction Patterns.
 <img width="500" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114748057-7fe20d00-9d1f-11eb-8fa2-13dffa35133b.png">
+
+
+## [Cluster Exploration](https://github.com/labsyspharm/cycif_viewer/wiki/ClusterExploration)
+Linked exploration of embedding / cluster and imagaging data.
+<img width="500" alt="Embedding" src="https://user-images.githubusercontent.com/3915140/136592890-21e5553b-8d85-4653-a394-dad5eec28d1b.png">
+
