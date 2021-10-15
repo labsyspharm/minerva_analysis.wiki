@@ -17,5 +17,8 @@ Spatial Analysis to Expore, Search, Confirm, and Compare Cell-Cell Interaction P
 
 ## [Cluster Exploration](https://github.com/labsyspharm/cycif_viewer/wiki/ClusterExploration)
 Linked exploration of low-dimensional projections (single-cell tabular data) and image data.
+<img width="500" alt="Embedding" src="https://user-images.githubusercontent.com/3915140/137555606-201f9d89-d421-456a-b66d-da7099c178f4.png
+">
+
 
 
