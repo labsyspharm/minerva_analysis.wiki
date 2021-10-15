@@ -1,6 +1,6 @@
 
 This extension allows to inspect clustering/classification outputs in image and linked embedding space.
-
+![](https://user-images.githubusercontent.com/3915140/137555606-201f9d89-d421-456a-b66d-da7099c178f4.png)
 ## Installation
 
 ### For End Users
