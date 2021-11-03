@@ -21,7 +21,7 @@ Select channels for viewing under 'Channels' and use the slider to adjust contra
 
 ![image2](https://user-images.githubusercontent.com/51902642/140001002-4cd867d6-8158-4e34-b17f-bade969a4e22.png)
 
-https://user-images.githubusercontent.com/51902642/140001742-e75821da-87dd-41be-be5d-0515a1f941ef.mov
+![vlc-record-2021-11-02-22h26m32s-Screen Recording 2021-11-02 at 10 20 28 PM mov-](https://user-images.githubusercontent.com/51902642/140002288-db025795-59cb-4073-b89a-426126d2859d.gif)
 
 ### *Channel Gating*
 
