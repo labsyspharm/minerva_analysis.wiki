@@ -1,6 +1,6 @@
-Gating is an extension for 'cycif_viewer' that enables filtering of selected image channels based on the channel's intensity value range. Users can visualize the subset of segmented cells that are selected based on the channel filters and export the list to a csv file.
+Gating is an extension for 'minerva_analysis' that enables filtering of selected image channels based on the channel's intensity value range. Users can visualize the subset of segmented cells that are selected based on the channel filters and export the list to a csv file.
 
-<img width="700" alt="Screen Shot 2020-11-10 at 1 03 36 PM" src="https://user-images.githubusercontent.com/31503434/114749939-748fe100-9d21-11eb-95c2-c4524d1ab42a.png">  
+![Screen Shot 2021-11-02 at 9 24 21 PM](https://user-images.githubusercontent.com/51902642/139992180-d4fc1699-b6f2-4359-8216-65e60e6f0351.png)
 
 ## Installation
 
@@ -14,6 +14,12 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 2. Run from [readme.md](https://github.com/labsyspharm/minerva_analysis) (no new env updates)
 
 ## Functionality
+
+### *Channel Viewer*
+
+Select channels for viewing under 'Channels' and use slider to adjust contrast. Click on 'auto' for auto-contrasting using a Gaussian Mixture Model with 3 components (displayed above the slider with the pixel-level distribution).
+
+![image2](https://user-images.githubusercontent.com/51902642/140000458-c9b154b9-a87f-42a2-8423-0539ced15518.png)
 
 ### *Channel Gating*
 
