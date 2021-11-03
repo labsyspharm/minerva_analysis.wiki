@@ -25,21 +25,21 @@ Select channels for viewing under 'Channels' and use the slider to adjust contra
 
 Select channels for gating under 'CSV Gating' and use the slider to filter segmented cells by intensity range. Click on 'auto' for auto-gating using a Gaussian Mixture Model with 2 components (displayed above the slider with the cell-level distribution).
 
-![Screen Shot 2021-04-15 at 10 05 58 PM](https://user-images.githubusercontent.com/51902642/114962930-a5fbd000-9e39-11eb-886d-3e3d2004a2b6.png)
+![image3](https://user-images.githubusercontent.com/51902642/140003994-8d5b270f-b718-4394-8a34-630959798ac9.png)
 
-**Viewing channels for DNA1 (blue) and CD7 (red). Gating for cells with high intensity in CD7 channel.**
+**Viewing channels for Keratin (red), aSMA (blue), and CD45 (green). Gating for cells with high intensity in the CD45 channel.**
 
 ### *Multiple Channels*
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
 
-![Screen Shot 2021-04-15 at 10 06 29 PM](https://user-images.githubusercontent.com/51902642/114963104-fffc9580-9e39-11eb-85ba-dabc027c9071.png)
+![image4](https://user-images.githubusercontent.com/51902642/140004578-936be0e8-c819-40ec-b8c1-f306e99a4307.png)
 
-**Viewing and gating DNA1 (blue) and CD7 (red) channels. Centroids indicate selected cells for each channel.**
+**Viewing and gating channels for Keratin (red), aSMA (blue), and CD45 (green). Centroids indicate selected cells for each channel.**
 
 ### *Download Gating Info*
 
 Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections of segmented cells.
 
-![Screen Shot 2021-04-15 at 10 07 12 PM copy](https://user-images.githubusercontent.com/51902642/114963935-c75dbb80-9e3b-11eb-9859-df25d7b5275e.png)
+![image5](https://user-images.githubusercontent.com/51902642/140004921-d4a03d2a-d565-4c75-bd14-09fff26184fb.png)
 
