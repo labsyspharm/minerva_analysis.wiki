@@ -19,7 +19,7 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 Select channels for viewing under 'Channels' and use the slider to adjust contrast. Click on 'auto' for auto-contrasting using a Gaussian Mixture Model with 3 components (displayed above the slider with the pixel-level distribution).
 
-![image2](https://user-images.githubusercontent.com/51902642/140000912-34d3f305-c360-41f6-8296-ac7242c4a0e6.png)
+![image2](https://user-images.githubusercontent.com/51902642/140001002-4cd867d6-8158-4e34-b17f-bade969a4e22.png)
 
 ### *Channel Gating*
 
