@@ -43,3 +43,5 @@ Download a CSV file with the selected channel gates and their respective ranges 
 
 ![image5](https://user-images.githubusercontent.com/51902642/140004921-d4a03d2a-d565-4c75-bd14-09fff26184fb.png)
 
+And there are options next to Channels and CSV Gating for loading and saving previous settings (via a CSV file or a database created by the tool).
+
