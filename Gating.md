@@ -1,6 +1,6 @@
 Gating is an extension for 'minerva_analysis' that enables filtering of selected image channels based on the channel's intensity value range. Users can visualize the subset of segmented cells that are selected based on the channel filters and export the list to a csv file.
 
-![Screen Shot 2021-11-02 at 9 24 21 PM](https://user-images.githubusercontent.com/51902642/139992180-d4fc1699-b6f2-4359-8216-65e60e6f0351.png)
+![image1](https://user-images.githubusercontent.com/51902642/140000896-ecf6bf2f-ce60-454e-a182-f5ce51f54d77.png)
 
 ## Installation
 
@@ -17,13 +17,13 @@ Open the browser and navigate to: http://mts-lsp-l06208:8000/
 
 ### *Channel Viewer*
 
-Select channels for viewing under 'Channels' and use slider to adjust contrast. Click on 'auto' for auto-contrasting using a Gaussian Mixture Model with 3 components (displayed above the slider with the pixel-level distribution).
+Select channels for viewing under 'Channels' and use the slider to adjust contrast. Click on 'auto' for auto-contrasting using a Gaussian Mixture Model with 3 components (displayed above the slider with the pixel-level distribution).
 
-![image2](https://user-images.githubusercontent.com/51902642/140000458-c9b154b9-a87f-42a2-8423-0539ced15518.png)
+![image2](https://user-images.githubusercontent.com/51902642/140000912-34d3f305-c360-41f6-8296-ac7242c4a0e6.png)
 
 ### *Channel Gating*
 
-Select channel for gating under 'CSV Gating' and use slider to filter segmented cells by intensity range.
+Select channels for gating under 'CSV Gating' and use the slider to filter segmented cells by intensity range. Click on 'auto' for auto-gating using a Gaussian Mixture Model with 2 components (displayed above the slider with the cell-level distribution).
 
 ![Screen Shot 2021-04-15 at 10 05 58 PM](https://user-images.githubusercontent.com/51902642/114962930-a5fbd000-9e39-11eb-886d-3e3d2004a2b6.png)
 
