@@ -3,8 +3,8 @@ Scope2Screen is an extension for 'minerva_analysis' to allow [focus+context](htt
 ![image](https://user-images.githubusercontent.com/31503434/114732303-67b6c180-9d10-11eb-99d9-394c1b8a51a4.png)
 The extension offers (A) Channel & color selection for multi-channel rendering.  (B) A WebGL-based viewer capable of rendering 100+GB sized high-plexed and high-resolution (≥30k×30k) image data in real-time. (C) Interactive lensing forclose-up analysis - the lens shows a multi-channel immune setting that is different from the global context highlighting basic tissue composition. (D) Dotter panel - stores and organizes snapshots of annotated ROIs to filter, restore, navigate to the image location.
 
-The code is available in our lensing-branch of cycif_viewer:
-+ Scope2Screen: https://github.com/labsyspharm/minerva_analysis/tree/scope2screen
+The code is available in our seperate scope2screen repository:
++ Scope2Screen: https://github.com/labsyspharm/scope2screen
 
 This branch integrates our standalone WIP branch for 'minerva_anaysis' that implements and customizes lens tooling as an OpenSeaDragon pluging.
 
