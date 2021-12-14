@@ -10,6 +10,6 @@ The basic version of the tool provides a set of core functionalities for large s
 
 The codebase (see master branch) can be extended for more specific tasks. (see [Extensions](https://github.com/labsyspharm/cycif_viewer/wiki/Extensions)).
 
-Current Extensions: Lensing (ROI Exploration and Annotation) | Gating | Spatial Neighborhood Analysis
+Current Extensions: Lensing (ROI Exploration and Annotation) | Cluster Exploration | Gating | Spatial Neighborhood Analysis
 
-![image](https://user-images.githubusercontent.com/31503434/114915603-be47fc80-9df1-11eb-873d-58919de5b17e.png)
+![image](https://user-images.githubusercontent.com/31503434/146080160-99048e21-666d-4e48-8135-9c6d5fd41b50.png)
