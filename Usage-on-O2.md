@@ -9,15 +9,15 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 2. Transfer CSV file to a local folder.
 
 3. Log into O2.
-`ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
+* `ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
 
 4. Run an interactive job.
-`srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
+* `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
 
 5. Run gating tool.
-`conda activate minerva_analysis`
-`cd ~/src/minerva_analysis`
-`python3 run.py`
+* `conda activate minerva_analysis`
+* `cd ~/src/minerva_analysis`
+* `python3 run.py`
 
 6. Open http://localhost:8000/ on the browser.
 
