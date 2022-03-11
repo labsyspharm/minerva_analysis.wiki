@@ -21,6 +21,6 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 6. Open http://localhost:8000/ on the browser.
 
-7. Upload dataset using paths for files on scratch3.
+7. Upload dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
 
 This workflow was developed by Kenichi Shimada and Jeremy Muhlich at the Laboratory of Systems Pharmacology (LSP).
