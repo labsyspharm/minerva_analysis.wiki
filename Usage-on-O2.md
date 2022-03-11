@@ -4,11 +4,11 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 1. Transfer files from transfer cluster (or elsewhere) to scratch3 cluster.
 * `ssh user@transfer.rc.hms.harvard.edu`
-* `cp -r path/to/folder/ /n/scratch3/path/to/folder`
+* `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
 
 2. Transfer CSV file to a local folder.
 
-3. Log into O2.
+3. Log into O2 with port foward to localhost:8000.
 * `ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
 
 4. Run an interactive job.
