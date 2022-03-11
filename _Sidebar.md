@@ -16,5 +16,7 @@
 
 * [ClusterExploration](https://github.com/labsyspharm/minerva_analysis/wiki/ClusterExploration)
 
+[Usage on O2] (https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2)
+
 * [Neighborhood Analysis](https://github.com/labsyspharm/minerva_analysis/wiki/Neighborhood-Analysis)
 
