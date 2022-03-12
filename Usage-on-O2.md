@@ -2,7 +2,7 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 0. Clone the codebase for Minerva Analysis onto scratch3. Please refer to the README.md for instructions.
 
-1. Transfer files from transfer cluster (or elsewhere) to scratch3 cluster.
+1. Transfer files from O2 transfer cluster (or elsewhere) to scratch3 cluster.
 * `ssh user@transfer.rc.hms.harvard.edu`
 * `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
 
