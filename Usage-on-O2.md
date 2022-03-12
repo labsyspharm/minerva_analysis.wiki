@@ -8,7 +8,7 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 2. Transfer CSV file to a local folder.
 
-3. Log into O2 with port foward to localhost:8000.
+3. Log into O2 with port fowarding to localhost:8000.
 * `ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
 
 4. Run an interactive job.
