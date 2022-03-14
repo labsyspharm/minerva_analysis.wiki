@@ -1,10 +1,14 @@
 O2 is a high performance computing cluster at Harvard Medical School. Users can run Minerva Analysis on O2 and load datasets from the cluster with the following steps:
 
-0a. Clone or upload the codebase for Minerva Analysis onto scratch3.
-* NOTE: Remember to clone/upload the specific branch that you want to use (i.e. gating)
+## Setup Minerva Analysis on scratch3
 
-0b. 
-* Also you'll need to install Anaconda. Please 
+Please refer to the README for extended instructions.
+
+1. Clone/upload the specific branch of Minerva Analysis that you want to use (i.e. gating)
+* Install Anaconda
+
+
+## Run Minerva Analysis and upload data from scratch3
 
 1. Transfer files from O2 transfer cluster (or elsewhere) to scratch3 cluster.
 * `ssh user@transfer.rc.hms.harvard.edu`
