@@ -5,8 +5,18 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 Please refer to the README for extended instructions.
 
 1. Clone/upload the specific branch of Minerva Analysis that you want to use (i.e. gating)
-* Install Anaconda
+* You can download the zip folder, unzip it, and upload it to scratch3 using an SFTP client (Filezilla for Windows, CyberDuck for Mac).
 
+2. Install Anaconda on scratch3.
+* Download the Linux installer to a local folder (https://www.anaconda.com/products/individual#linux)
+* Upload the installer to scratch3.
+* Install Anaconda: `bash /path/to/Anaconda3-2020.02-Linux-x86_64.sh`
+
+3. Go to Minerva Analysis folder.
+* `cd /path/to/minerva_analysis`
+
+4. Create conda environment for Minerva Analysis.
+* `conda env create -f requirements.yml`
 
 ## Run Minerva Analysis and upload data from scratch3
 
