@@ -31,6 +31,7 @@ Please refer to the README for extended instructions.
 
 4. Run an interactive job.
 * `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
+* NOTE: This can take a minute.
 
 5. Run gating tool.
 * `conda activate minerva_analysis`
