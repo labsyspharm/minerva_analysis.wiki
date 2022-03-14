@@ -24,7 +24,7 @@ Please refer to the README for extended instructions.
 * `ssh user@transfer.rc.hms.harvard.edu`
 * `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
 
-2. Transfer CSV file to a local folder.
+2. Transfer CSV file to a local folder using an SFTP client.
 
 3. Log into O2 with port fowarding to localhost:8000.
 * `ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
@@ -40,6 +40,7 @@ Please refer to the README for extended instructions.
 
 6. Open http://localhost:8000/ on the browser.
 
-7. Upload dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
+7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
+* The paths for files on scratch3 should start with /n/scratch3/ (e.g. /n/scratch3/path/to/dataset/registration/image.ome.tif)
 
 This workflow was developed by Kenichi Shimada and Jeremy Muhlich at the Laboratory of Systems Pharmacology (LSP).
