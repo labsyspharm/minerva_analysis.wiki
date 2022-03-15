@@ -6,7 +6,7 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 Please refer to the README for extended instructions.
 
-1. Clone/upload the specific branch of Minerva Analysis that you want to use (i.e. gating)
+1. Clone/upload the gating branch of Minerva Analysis.
 * You can download the zip folder, unzip it, and upload it to scratch3 using an SFTP client (Filezilla for Windows, CyberDuck for Mac).
 
 2. Install Anaconda on scratch3.
