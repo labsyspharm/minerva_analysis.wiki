@@ -1,6 +1,6 @@
 O2 is a high performance computing cluster at Harvard Medical School. Users can run Minerva Analysis on O2 and load datasets from the cluster with the following steps:
 
-## Setup Minerva Analysis on scratch3
+## Setup the **Gating branch** of Minerva Analysis on scratch3
 
 Please refer to the README for extended instructions.
 
