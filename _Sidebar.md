@@ -18,4 +18,4 @@
 
 * [Neighborhood Analysis](https://github.com/labsyspharm/minerva_analysis/wiki/Neighborhood-Analysis)
 
-[Usage on O2](https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2)
+[Gating Usage on O2](https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2)
