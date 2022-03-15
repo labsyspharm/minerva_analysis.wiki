@@ -12,6 +12,8 @@
 
 * [Gating](https://github.com/labsyspharm/minerva_analysis/wiki/Gating)
 
+** [Gating](https://github.com/labsyspharm/minerva_analysis/wiki/Gating)
+
 * [Scope2Screen](https://github.com/labsyspharm/minerva_analysis/wiki/Scope2Screen)
 
 * [ClusterExploration](https://github.com/labsyspharm/minerva_analysis/wiki/ClusterExploration)
