@@ -1,48 +1,59 @@
 O2 is a high performance computing cluster at Harvard Medical School. Users can run Minerva Analysis on O2 and load datasets from the cluster with the following steps:
-
+​
 **Note: This workflow is currently optimized only for the gating branch.**
-
-## Setup the **Gating Branch** of Minerva Analysis on scratch3
-
+​
+## Setup the **Gating Branch** of Minerva Analysis on O2
+​
 Please refer to the README for extended instructions.
-
-1. Clone/upload the gating branch of Minerva Analysis.
-* You can download the zip folder, unzip it, and upload it to scratch3 using an SFTP client (Filezilla for Windows, CyberDuck for Mac).
-
-2. Install Anaconda on scratch3.
-* Download the Linux installer to a local folder (https://www.anaconda.com/products/individual#linux)
-* Upload the installer to scratch3.
-* Install Anaconda: `bash /path/to/Anaconda3-2020.02-Linux-x86_64.sh`
-
+​
+1. Connect to O2 via SSH and start an interactive job.
+* `ssh user@o2.hms.harvard.edu`
+* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
+​
+2. Clone or update the gating branch of Minerva Analysis. In the following example, it assumes `minerva_analysis` is saved under `~/src`.
+* `mkdir ~/src` if the directory `~/src` doesn't exist
+* `cd ~/src`
+​
+If this is the first time:
+* `git clone https://github.com/labsyspharm/minerva_analysis.git`
+* `git checkout gating`
+​
+If you downloaded the repo a while ago and want to update it:
+* `git pull`
+​
 3. Go to Minerva Analysis folder.
 * `cd /path/to/minerva_analysis`
-
-4. Create conda environment for Minerva Analysis.
+​
+4. Load `conda2` and create conda environment for Minerva Analysis.
+* `module load conda2`
 * `conda env create -f requirements.yml`
-
+​
 ## Run Minerva Analysis and upload data from scratch3
-
-1. Transfer files from O2 transfer cluster (or elsewhere) to scratch3 cluster.
+​
+We assume that you ran MCMICRO on your sample and generated a multichannel image (e.g., `*ome.tif`), a segmentation mask (e.g., `cellMask*.tif`), a spatial feature table (SFT, e.g., `*.CSV`) for the sample. We also assume here that your data are in `/files/` or `/n/files` which a computation node doesn't have access to, and we first transfer the files to a directory under `/n/scratch3`, but you can transfer them to anywhere as long as the computation node have access to the path.
+​
+1. Log into the transfer node and transfer the files to your directory under `/n/scratch3`.
+​
 * `ssh user@transfer.rc.hms.harvard.edu`
 * `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
-
-2. Transfer CSV file to a local folder using an SFTP client.
-
+​
+2. Transfer the SFT (CSV) to a local folder using an SFTP client (e.g. Filezilla for Windows, CyberDuck for Mac).
+​
 3. Log into O2 with port fowarding to localhost:8000.
 * `ssh -L 8000:localhost:8000 user@o2.hms.harvard.edu`
-
+​
 4. Run an interactive job.
 * `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
 * NOTE: This can take a minute.
-
+​
 5. Run gating tool.
 * `conda activate minerva_analysis`
-* `cd ~/src/minerva_analysis`
+* `cd ~/src/minerva_analysis` (or wherever you saved your `minerva_analysis` during setup)
 * `python3 run.py`
-
-6. Open http://localhost:8000/ on the browser.
-
+​
+6. Open `http://localhost:8000/` on the browser.
+​
 7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
-* The paths for files on scratch3 should start with /n/scratch3/ (e.g. /n/scratch3/path/to/dataset/registration/image.ome.tif)
-
+* The paths for files on scratch3 should start with /n/scratch3/ (e.g. `/n/scratch3/path/to/dataset/registration/image.ome.tif`)
+​
 This workflow was developed by Kenichi Shimada and Jeremy Muhlich at the Laboratory of Systems Pharmacology (LSP).
