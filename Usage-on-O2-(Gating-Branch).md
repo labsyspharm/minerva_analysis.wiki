@@ -55,5 +55,5 @@ We assume that you ran MCMICRO on your sample and generated a multichannel image
 ​
 7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
 * The paths for files on scratch3 should start with /n/scratch3/ (e.g. `/n/scratch3/path/to/dataset/registration/image.ome.tif`)
-​
+
 This workflow was developed by Kenichi Shimada and Jeremy Muhlich at the Laboratory of Systems Pharmacology (LSP).
