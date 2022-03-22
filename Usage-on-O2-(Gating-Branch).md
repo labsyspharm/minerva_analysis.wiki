@@ -10,19 +10,16 @@ Please refer to the README for extended instructions.
 * `ssh user@o2.hms.harvard.edu`
 * `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 ​
-2. Clone or update the gating branch of Minerva Analysis. In the following example, it assumes `minerva_analysis` is saved under `~/src`.
+2. If this is the first time, clone the gating branch of Minerva Analysis:
 * `mkdir ~/src` if the directory `~/src` doesn't exist
 * `cd ~/src`
-​
-If this is the first time:
 * `git clone https://github.com/labsyspharm/minerva_analysis.git`
+* `cd ~/src/minerva_analysis`
 * `git checkout gating`
-​
-If you downloaded the repo a while ago and want to update it:
 * `git pull`
-​
+
 3. Go to Minerva Analysis folder.
-* `cd /path/to/minerva_analysis`
+* `cd ~/src/minerva_analysis`
 ​
 4. Load `conda2` and create conda environment for Minerva Analysis.
 * `module load conda2`
@@ -47,8 +44,12 @@ We assume that you ran MCMICRO on your sample and generated a multichannel image
 * NOTE: This can take a minute.
 ​
 5. Run gating tool.
+* `module load conda2`
 * `conda activate minerva_analysis`
-* `cd ~/src/minerva_analysis` (or wherever you saved your `minerva_analysis` during setup)
+  * If this is your first time activating the environment, you may see the following error: `CommandNotFoundError: Your shell has not been properly configured to use 'conda activate'.`
+  * Please run `conda init bash`, then exit the interactive job with `exit`, and start another interactive job with `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
+  * Then you will need to re-run `module load conda2` and `conda activate minerva_analysis`
+* `cd ~/src/minerva_analysis`
 * `python3 run.py`
 ​
 6. Open `http://localhost:8000/` on the browser.
