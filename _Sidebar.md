@@ -19,3 +19,5 @@
 * [Neighborhood Analysis](https://github.com/labsyspharm/minerva_analysis/wiki/Neighborhood-Analysis)
 
 [Usage on O2 (Gating Branch)](https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2-(Gating-Branch))
+
+[FAQ](https://github.com/labsyspharm/minerva_analysis/wiki/FAQ)
