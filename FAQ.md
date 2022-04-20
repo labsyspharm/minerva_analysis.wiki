@@ -1,6 +1,8 @@
 **Why is the tool getting stuck while loading the image channels?**
 
-Please check that your image is pyramided.
+Please check that your image is pyramided or that your image processing pipeline generates a pyramided image.
+
+If you're not using MCMICRO, please consider using MCMICRO to process your image. The output from MCMICRO is pyramided by default.
 
 **Why doesn’t my segmentation mask correctly outline the cells on my image?**
 
@@ -16,4 +18,6 @@ Please check that you’re cloning the gating branch of Minerva Analysis. Other 
 
 **Why am I getting an out of memory error?**
 
-Please check that your image is pyramided.
+Please check that your image is pyramided or that your image processing pipeline generates a pyramided image.
+
+If you're not using MCMICRO, please consider using MCMICRO to process your image. The output from MCMICRO is pyramided by default.
