@@ -5,6 +5,7 @@ Please check that you’re using the most updated version of MCMICRO for generat
 If you’re using the most updated version, the levels for the segmentation mask and the image may not be in sync. Please check that any post-processing or cropping was applied to both the segmentation mask and the image.
 
 **Why am I getting an out of memory error on O2? **
+
 **Or why is the tool getting stuck while loading the image channels?**
 
 For both issues, please check that your image is pyramided.
