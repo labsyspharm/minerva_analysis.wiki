@@ -10,6 +10,6 @@ If you’re using the most updated version, the levels for the segmentation mask
 For both issues, please check that your image is pyramided.
 
 ### Gating tool on O2
-**(Gating tool on O2) Why am I getting import errors for various packages?**
+**Why am I getting import errors for various packages?**
 
 Please check that you’re cloning the gating branch of Minerva Analysis. Other branches have requirement files with different packages and versions of packages so the conda environment created during setup will not work with the gating tool.
