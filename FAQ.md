@@ -10,6 +10,8 @@ Please check that you’re using the most updated version of MCMICRO for generat
 
 If you’re using the most updated version, the levels for the segmentation mask and the image may not be in sync. Please check that any post-processing or cropping was applied to both the segmentation mask and the image.
 
+
+
 ### Gating tool on O2
 
 **Why am I getting import errors for various packages?**
@@ -21,3 +23,8 @@ Please check that you’re cloning the **gating branch** of Minerva Analysis. Ot
 Please check that your image is pyramided or that your image processing pipeline generates a pyramided image.
 
 If you're not using MCMICRO, please consider using MCMICRO to process your image. The output from MCMICRO is pyramided by default.
+
+** Why can I not upload my data (errors, or tool stops)? **
+
+Please make sure that you copied the correct path for the channels and segmentation mask into the text fields. The path should not contain any " or '.
+
