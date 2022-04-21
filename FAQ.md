@@ -12,7 +12,7 @@ If you’re using the most updated version, the levels for the segmentation mask
 
 **Why can I not upload my data (errors, or tool stops)?**
 
-Please make sure that you copied the correct path for the channels and segmentation mask into the text fields. The path should not contain any " or '.
+Please make sure that you copied the correct path for the channels and segmentation mask into the text fields. The path should not start or end with any " or ', which sometimes happens when copying them from the explorer etc. .
 
 
 ### Gating tool on O2
