@@ -24,7 +24,7 @@ Please check that your image is pyramided or that your image processing pipeline
 
 If you're not using MCMICRO, please consider using MCMICRO to process your image. The output from MCMICRO is pyramided by default.
 
-** Why can I not upload my data (errors, or tool stops)? **
+**Why can I not upload my data (errors, or tool stops)?**
 
 Please make sure that you copied the correct path for the channels and segmentation mask into the text fields. The path should not contain any " or '.
 
