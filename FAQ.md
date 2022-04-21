@@ -14,7 +14,7 @@ If you’re using the most updated version, the levels for the segmentation mask
 
 **Why am I getting import errors for various packages?**
 
-Please check that you’re cloning the gating branch of Minerva Analysis. Other branches have requirement files with different packages and versions of packages so the conda environment created during setup will not work with the gating tool.
+Please check that you’re cloning the **gating branch** of Minerva Analysis. Other branches have requirement files with different packages and versions of packages so the conda environment created during setup will not work with the gating tool.
 
 **Why am I getting an out of memory error?**
 
