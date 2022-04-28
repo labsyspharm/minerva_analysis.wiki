@@ -3,9 +3,10 @@
 Importing cohort data requires pressing the add linked dataset button and importing all specimens at once
 ![image](https://user-images.githubusercontent.com/3915140/165776003-4febe424-8ad1-4b71-8f61-012138993f14.png)
 
+[InterfaceTeaserFinal.pdf](https://github.com/labsyspharm/minerva_analysis/files/8583683/InterfaceTeaserFinal.pdf)
 
-![](https://user-images.githubusercontent.com/3915140/114956146-46e38e80-9e2c-11eb-9f5d-cf34ea676b0c.png)
-This visual analytics approach to spatial neighborhood analysis in pathology imaging includes **(a)**, a scalable and interactive image viewer, enabling interaction with the pathology image directly, with the segmentation outlines of relevant spatial neighborhoods superimposed on the image and **(b)**, colored with the phenotype legend. **(c)** Different marker channels can be turned on and pseudocolored to add information to the image. **(d)** The cellular makeup of the selected neighborhood is visualized in the neighborhood composition space, as is **(e)**, the position of this selection in an embedded version of the neighborhoods in the neighborhood embedding space. **(f)**, Identified neighborhood clusters are saved to a database and users can edit, label, delete, and add new selections to this list as they go through their analysis workflow.
+Visinity interface. a) Image viewer: multiplex whole-slide tissue images highlighting spatial cell arrangement. b) Cohort view: search, apply, compare spatial patterns across different specimens. c) Neighborhood composition view: visualizes cell types that make up cell neighborhoods; d) UMAP embedding view: encodes cells with similar neighborhood as dots close to each other; e) Correlation matrix: pairwise interactions between cells; f) Comparison \& summary view: different small multiple encodings of extracted patterns. g) Neighborhood search: finds cells with similar neighborhood; h) Interactive clustering: automated detection of neighborhood patterns; i) Annotation panel: save and name patterns;  j) Channel selection: color and combine image channels.
+
 
 Example Features:
 * ROI exploration of spatial neighborhoods in tissue imaging
