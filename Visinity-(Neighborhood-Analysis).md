@@ -3,7 +3,8 @@
 Importing cohort data requires pressing the add linked dataset button and importing all specimens at once
 ![image](https://user-images.githubusercontent.com/3915140/165776003-4febe424-8ad1-4b71-8f61-012138993f14.png)
 
-[InterfaceTeaserFinal.pdf](https://github.com/labsyspharm/minerva_analysis/files/8583683/InterfaceTeaserFinal.pdf)
+![InterfaceTeaserFinal](https://user-images.githubusercontent.com/3915140/165777022-580b8b96-07e9-4928-acf4-0f23f418985d.jpg)
+
 
 Visinity interface. a) Image viewer: multiplex whole-slide tissue images highlighting spatial cell arrangement. b) Cohort view: search, apply, compare spatial patterns across different specimens. c) Neighborhood composition view: visualizes cell types that make up cell neighborhoods; d) UMAP embedding view: encodes cells with similar neighborhood as dots close to each other; e) Correlation matrix: pairwise interactions between cells; f) Comparison \& summary view: different small multiple encodings of extracted patterns. g) Neighborhood search: finds cells with similar neighborhood; h) Interactive clustering: automated detection of neighborhood patterns; i) Annotation panel: save and name patterns;  j) Channel selection: color and combine image channels.
 
