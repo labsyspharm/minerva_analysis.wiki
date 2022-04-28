@@ -1,6 +1,8 @@
 **Visinity**
 
-Im
+Importing cohort data requires pressing the add linked dataset button and importing all specimens at once
+![image](https://user-images.githubusercontent.com/3915140/165776003-4febe424-8ad1-4b71-8f61-012138993f14.png)
+
 
 ![](https://user-images.githubusercontent.com/3915140/114956146-46e38e80-9e2c-11eb-9f5d-cf34ea676b0c.png)
 This visual analytics approach to spatial neighborhood analysis in pathology imaging includes **(a)**, a scalable and interactive image viewer, enabling interaction with the pathology image directly, with the segmentation outlines of relevant spatial neighborhoods superimposed on the image and **(b)**, colored with the phenotype legend. **(c)** Different marker channels can be turned on and pseudocolored to add information to the image. **(d)** The cellular makeup of the selected neighborhood is visualized in the neighborhood composition space, as is **(e)**, the position of this selection in an embedded version of the neighborhoods in the neighborhood embedding space. **(f)**, Identified neighborhood clusters are saved to a database and users can edit, label, delete, and add new selections to this list as they go through their analysis workflow.
