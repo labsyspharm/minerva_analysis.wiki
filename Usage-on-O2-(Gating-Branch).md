@@ -2,7 +2,7 @@ O2 is a high performance computing cluster at Harvard Medical School. Users can 
 
 **Note: This workflow is currently optimized only for the gating branch.**
 ​
-## Setup the **Gating Branch** of Minerva Analysis on O2
+## First-time setup of the **Gating Branch** of Minerva Analysis on O2
 ​
 Please refer to the README for extended instructions.
 ​
@@ -10,7 +10,7 @@ Please refer to the README for extended instructions.
 * `ssh user@o2.hms.harvard.edu`
 * `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 ​
-2. If this is the first time, clone the gating branch of Minerva Analysis:
+2. If this is the first time, clone the gating branch of Minerva Analysis.
 * `mkdir ~/src` if the directory `~/src` doesn't exist
 * `cd ~/src`
 * `git clone https://github.com/labsyspharm/minerva_analysis.git`
@@ -24,8 +24,27 @@ Please refer to the README for extended instructions.
 4. Load `conda2` and create conda environment for Minerva Analysis.
 * `module load conda2`
 * `conda env create -f requirements.yml`
+
+## Update Minerva Analysis on O2
+
+If there are new updates or a new release, please run these steps to update your codebase on O2.
+
+1. Connect to O2 via SSH and start an interactive job.
+* `ssh user@o2.hms.harvard.edu`
+* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
+
+2. Go to Minerva Analysis folder.
+* `cd ~/src/minerva_analysis`
 ​
-## Run Minerva Analysis and upload data from scratch3
+3. Pull updates from the GitHub repo.
+* `git checkout gating`
+* `git pull`
+
+4. Update the conda environment.
+* `module load conda2`
+* `conda env update --name minerva_analysis --file requirements.yml --prune`
+​
+## Run Minerva Analysis on O2 and upload data from scratch3
 ​
 We assume that you ran MCMICRO on your sample and generated a multichannel image (e.g., `*ome.tif`), a segmentation mask (e.g., `cellMask*.tif`), a spatial feature table (SFT, e.g., `*.CSV`) for the sample. We also assume here that your data are in `/files/` or `/n/files` which a computation node doesn't have access to, and we first transfer the files to a directory under `/n/scratch3`, but you can transfer them to anywhere as long as the computation node have access to the path.
 ​
