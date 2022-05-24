@@ -31,7 +31,7 @@ If there are new updates or a new release, please run these steps to update your
 
 1. Connect to O2 via SSH and start an interactive job.
 * `ssh user@o2.hms.harvard.edu`
-* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash   `
+* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash  `
 
 2. Go to Minerva Analysis folder.
 * `cd ~/src/minerva_analysis`
