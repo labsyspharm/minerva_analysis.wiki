@@ -6,7 +6,7 @@ Gating is an extension for 'minerva_analysis' that enables filtering of selected
 
 ### For End Users
 Download latest [release](https://github.com/labsyspharm/minerva_analysis/releases) and execute it. This will start a local server on your machine.
-Open the browser and navigate to: http://mts-lsp-l06208:8000/
+Open the browser and navigate to: http://localhost:8000/
 
 ### For Developers
 1. Clone locally from Github: `git clone -b gating git@github.com:labsyspharm/minerva_analysis.git`
