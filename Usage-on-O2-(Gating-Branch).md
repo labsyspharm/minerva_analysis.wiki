@@ -8,7 +8,7 @@ Please refer to the README for extended instructions.
 ​
 1. Connect to O2 via SSH and start an interactive job.
 * `ssh user@o2.hms.harvard.edu`
-* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash  `
+* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 ​
 2. If this is the first time, clone the gating branch of Minerva Analysis.
 * `mkdir ~/src` if the directory `~/src` doesn't exist
@@ -31,7 +31,7 @@ If there are new updates or a new release, please run these steps to update your
 
 1. Connect to O2 via SSH and start an interactive job.
 * `ssh user@o2.hms.harvard.edu`
-* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash  `
+* `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 
 2. Go to Minerva Analysis folder.
 * `cd ~/src/minerva_analysis`
@@ -66,7 +66,7 @@ We assume that you ran MCMICRO on your sample and generated a multichannel image
 * `module load conda2`
 * `conda activate minerva_analysis`
   * If this is your first time activating the environment, you may see the following error: `CommandNotFoundError: Your shell has not been properly configured to use 'conda activate'.`
-  * Please run `conda init bash`, then exit the interactive job with `exit  `, and start another interactive job with `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash   `
+  * Please run `conda init bash`, then exit the interactive job with `exit  `, and start another interactive job with `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
   * Then you will need to re-run `module load conda2` and `conda activate minerva_analysis`
 * `cd ~/src/minerva_analysis`
 * `python3 run.py`
