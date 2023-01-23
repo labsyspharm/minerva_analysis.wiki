@@ -18,6 +18,6 @@
 
 * [Visinity (Neighborhood Analysis)](https://github.com/labsyspharm/minerva_analysis/wiki/Visinity-(Neighborhood-Analysis))
 
-[Usage on O2 (Gating Branch)](https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2-(Gater))
+[Usage on O2 (Gater)](https://github.com/labsyspharm/minerva_analysis/wiki/Usage-on-O2-(Gater))
 
 [FAQ](https://github.com/labsyspharm/minerva_analysis/wiki/FAQ)
