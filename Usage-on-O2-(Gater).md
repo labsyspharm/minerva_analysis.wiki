@@ -7,7 +7,10 @@ O2 is a high performance computing cluster at Harvard Medical School. Minerva An
 
 We assume that you ran MCMICRO on your sample and generated a multichannel image (e.g., `*ome.tif`), a segmentation mask (e.g., `cellMask*.tif`), a spatial feature table (SFT, e.g., `*.CSV`) for the sample. We also assume here that your data are in `/files/` or `/n/files` which a computation node doesn't have access to, and we first transfer the files to a directory under `/n/scratch3`, but you can transfer them to anywhere as long as the computation node have access to the path.
 
-# Option 1 - From /n/groups/lsp/gater
+# Option 1 - Run Gater on O2.
+
+The easiest option to use Gater on O2 is to run a preinstalled version from '/n/groups/lsp/gater/'.
+The following description will guide you how to run it.
 
 Note: Please replace `USER` with your HMS user ID and `PORT` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
 
@@ -40,7 +43,7 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
 * The paths for files on scratch3 should start with /n/scratch3/ (e.g. `/n/scratch3/path/to/dataset/registration/image.ome.tif`)
 
-# Option 2 - From a cloned repo in your home directory
+# Option 2 - Install and Run your own version of Gater in your home directory
 
 There are 3 parts to running the Gater tool from a cloned repo.
 
