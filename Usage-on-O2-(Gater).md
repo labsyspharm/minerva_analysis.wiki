@@ -7,7 +7,7 @@ O2 is a high performance computing cluster at Harvard Medical School. Minerva An
 
 We assume that you ran MCMICRO on your sample and generated a multichannel image (e.g., `*ome.tif`), a segmentation mask (e.g., `cellMask*.tif`), a spatial feature table (SFT, e.g., `*.CSV`) for the sample. We also assume here that your data are in `/files/` or `/n/files` which a computation node doesn't have access to, and we first transfer the files to a directory under `/n/scratch3`, but you can transfer them to anywhere as long as the computation node have access to the path.
 
-# Option 1 - Run Gater on O2.
+# Option 1 - Run Gater on O2
 
 The easiest option to use Gater on O2 is to run a preinstalled version from '/n/groups/lsp/gater/'.
 The following description will guide you how to run it.
