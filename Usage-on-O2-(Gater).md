@@ -28,11 +28,10 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 * NOTE: This can take a minute.
 ​
 5. Load the Conda environment.
-* `module load conda2`
 * `conda activate /n/groups/lsp/gater/env_gating`
   * If this is your first time activating the environment, you may see the following error: `CommandNotFoundError: Your shell has not been properly configured to use 'conda activate'.`
   * Please run `conda init bash`, then exit the interactive job with `exit  `, and start another interactive job with `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
-  * Then you will need to re-run `module load conda2` and `conda activate /n/groups/lsp/gater/env_gating`
+  * Then you will need to re-run `conda activate /n/groups/lsp/gater/env_gating`
 
 6. Run the Gater tool.
 * `cd /n/groups/lsp/gater/minerva_analysis`
@@ -70,8 +69,7 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 3. Go to Minerva Analysis folder.
 * `cd ~/src/minerva_analysis`
 ​
-4. Load `conda2` and create conda environment for Minerva Analysis.
-* `module load conda2`
+4. Create conda environment for Minerva Analysis.
 * `conda env create -f requirements.yml`
 
 ## Pull updates for Gater
