@@ -20,11 +20,11 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 ​
 2. Transfer the SFT (CSV) to a local folder using an SFTP client (e.g. Filezilla for Windows, CyberDuck for Mac).
 ​
-3. Log into O2 with port forwarding to localhost:PORT.
-* `ssh -L PORT:localhost:PORT USER@o2.hms.harvard.edu`
+3. Log into O2 with port forwarding to localhost:<PORT>.
+* `ssh -L <PORT>:localhost:<PORT> USER@o2.hms.harvard.edu`
 ​
 4. Run an interactive job.
-* `srun --pty -p interactive --mem 10G -t 0-12 --tunnel PORT:PORT /bin/bash`
+* `srun --pty -p interactive --mem 10G -t 0-12 --tunnel <PORT>:<PORT> /bin/bash`
 * NOTE: This can take a minute.
 ​
 5. Load the Conda environment.
@@ -36,9 +36,9 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 
 6. Run the Gater tool.
 * `cd /n/groups/lsp/gater/minerva_analysis`
-* `python3 run.py`
+* `python3 run.py <PORT>`
 ​
-6. Open `http://localhost:PORT/` on the browser.
+6. Open `http://localhost:<PORT>/` on the browser.
 ​
 7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
 * The paths for files on scratch3 should start with /n/scratch3/ (e.g. `/n/scratch3/path/to/dataset/registration/image.ome.tif`)
@@ -103,11 +103,11 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 ​
 2. Transfer the SFT (CSV) to a local folder using an SFTP client (e.g. Filezilla for Windows, CyberDuck for Mac).
 ​
-3. Log into O2 with port fowarding to localhost:PORT.
-* `ssh -L PORT:localhost:PORT USER@o2.hms.harvard.edu`
+3. Log into O2 with port fowarding to localhost:<PORT>.
+* `ssh -L <PORT>:localhost:<PORT> USER@o2.hms.harvard.edu`
 ​
 4. Run an interactive job.
-* `srun --pty -p interactive --mem 10G -t 0-12 --tunnel PORT:PORT /bin/bash   `
+* `srun --pty -p interactive --mem 10G -t 0-12 --tunnel <PORT>:<PORT> /bin/bash   `
 * NOTE: This can take a minute.
 ​
 5. Run the Gater tool.
@@ -117,7 +117,7 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
   * Please run `conda init bash`, then exit the interactive job with `exit  `, and start another interactive job with `srun --pty -p interactive --mem 10G -t 0-12 --tunnel 8000:8000 /bin/bash`
   * Then you will need to re-run `module load conda2` and `conda activate minerva_analysis`
 * `cd ~/src/minerva_analysis`
-* `python3 run.py`
+* `python3 run.py <PORT>`
 ​
 6. Open `http://localhost:8000/` on the browser.
 ​
