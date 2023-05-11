@@ -12,16 +12,16 @@ We assume that you ran MCMICRO on your sample and generated a multichannel image
 The easiest option to use Gater on O2 is to run a preinstalled version from '/n/groups/lsp/gater/'.
 The following description will guide you how to run it.
 
-Note: Please replace `USER` with your HMS user ID and `PORT` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
+Note: Please replace `<USER>` with your HMS user ID and `<PORT>` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
 
 1. Log into the transfer node and transfer the files to your directory under `/n/scratch3`.
-* `ssh USER@transfer.rc.hms.harvard.edu`
+* `ssh <USER>@transfer.rc.hms.harvard.edu`
 * `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
 ​
 2. Transfer the SFT (CSV) to a local folder using an SFTP client (e.g. Filezilla for Windows, CyberDuck for Mac).
 ​
 3. Log into O2 with port forwarding to localhost:<PORT>.
-* `ssh -L <PORT>:localhost:<PORT> USER@o2.hms.harvard.edu`
+* `ssh -L <PORT>:localhost:<PORT> <USER>@o2.hms.harvard.edu`
 ​
 4. Run an interactive job.
 * `srun --pty -p interactive --mem 10G -t 0-12 --tunnel <PORT>:<PORT> /bin/bash`
@@ -42,6 +42,8 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 7. Upload the dataset using paths for files on scratch3. The CSV file should be uploaded from a local directory.
 * The paths for files on scratch3 should start with /n/scratch3/ (e.g. `/n/scratch3/path/to/dataset/registration/image.ome.tif`)
 
+NOTE: For the pre-installed version on O2, the uploaded files are in `/home/<USER>/.local/share/minerva_analysis/data/`
+
 # Option 2 - Install and Run your own Version of Gater (in your O2 Home Directory)
 
 There are 3 parts to running the Gater tool from a cloned repo.
@@ -52,10 +54,10 @@ There are 3 parts to running the Gater tool from a cloned repo.
 ​
 ## First-time setup of Gater
 ​
-Note: Please replace `USER` with your HMS user ID and `PORT` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
+Note: Please replace `<USER>` with your HMS user ID and `<PORT>` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
 ​
 1. Connect to O2 via SSH and start an interactive job.
-* `ssh USER@o2.hms.harvard.edu`
+* `ssh <USER>@o2.hms.harvard.edu`
 * `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 ​
 2. Clone the gating branch of Minerva Analysis.
@@ -74,10 +76,10 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 
 ## Pull updates for Gater
 
-Note: Please replace `USER` with your HMS user ID and `PORT` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
+Note: Please replace `<USER>` with your HMS user ID and `<PORT>` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
 
 1. Connect to O2 via SSH and start an interactive job.
-* `ssh USER@o2.hms.harvard.edu`
+* `ssh <USER>@o2.hms.harvard.edu`
 * `srun --pty -p interactive --mem 10G -t 0-12 /bin/bash`
 
 2. Go to Minerva Analysis folder.
@@ -93,16 +95,16 @@ Note: Please replace `USER` with your HMS user ID and `PORT` with the port numbe
 ​
 ## Run Gater on O2 and upload data from scratch3
 
-Note: Please replace `USER` with your HMS user ID and `PORT` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
+Note: Please replace `<USER>` with your HMS user ID and `<PORT>` with the port number you want to use (e.g. 8008). If the port is unavailable, please try using another port number.
 ​
 1. Log into the transfer node and transfer the files to your directory under `/n/scratch3`.
-* `ssh USER@transfer.rc.hms.harvard.edu`
+* `ssh <USER>@transfer.rc.hms.harvard.edu`
 * `cp -r path/to/folder/data /n/scratch3/path/to/folder/`
 ​
 2. Transfer the SFT (CSV) to a local folder using an SFTP client (e.g. Filezilla for Windows, CyberDuck for Mac).
 ​
 3. Log into O2 with port fowarding to localhost:<PORT>.
-* `ssh -L <PORT>:localhost:<PORT> USER@o2.hms.harvard.edu`
+* `ssh -L <PORT>:localhost:<PORT> <USER>@o2.hms.harvard.edu`
 ​
 4. Run an interactive job.
 * `srun --pty -p interactive --mem 10G -t 0-12 --tunnel <PORT>:<PORT> /bin/bash   `
