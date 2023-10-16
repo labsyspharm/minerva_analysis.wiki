@@ -55,4 +55,4 @@ Download a CSV file with the selected channel gates and their respective ranges 
 
 ![image5](https://github.com/labsyspharm/minerva_analysis/assets/51902642/717e9b1d-864f-4d3a-abc7-16196cf8b5ae)
 
-Settings (channels, gating, lasso selections) that are downloaded can be uploaded to restore previous settings.
+Channels, gating, and lasso selections that are downloaded can be uploaded to restore previous settings.
