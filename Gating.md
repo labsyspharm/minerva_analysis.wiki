@@ -21,7 +21,7 @@ Select channels for viewing under 'Channels' and use the slider to adjust contra
 
 There are buttons next to 'Channels' for saving and loading previous settings via a CSV file or a database created by the tool.
 
-![image2](https://user-images.githubusercontent.com/51902642/140003522-e370c0f4-8c04-4ff7-bd92-ebeebc2c1943.png)
+![image2](https://github.com/labsyspharm/minerva_analysis/assets/51902642/4b3f042d-da43-4f33-9a2e-91842974d2eb)
 
 ### *Channel Gating*
 
@@ -29,7 +29,7 @@ Select channels for gating under 'CSV Gating' and use the slider to filter segme
 
 There are buttons next to 'CSV Gating' for saving and loading previous settings via a CSV file or a database created by the tool.
 
-![image3](https://user-images.githubusercontent.com/51902642/140003994-8d5b270f-b718-4394-8a34-630959798ac9.png)
+![image3](https://github.com/labsyspharm/minerva_analysis/assets/51902642/40cab56d-695b-4bed-8acc-4f3aa263d6e2)
 
 **Viewing channels for Keratin (red), aSMA (blue), and CD45 (green). Gating for cells with high intensity in the CD45 channel.**
 
@@ -37,7 +37,7 @@ There are buttons next to 'CSV Gating' for saving and loading previous settings 
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
 
-![image4](https://user-images.githubusercontent.com/51902642/140004578-936be0e8-c819-40ec-b8c1-f306e99a4307.png)
+![image4](https://github.com/labsyspharm/minerva_analysis/assets/51902642/07db6315-db10-4472-b7ed-483a45b0e68f)
 
 **Viewing and gating channels for Keratin (red), aSMA (blue), and CD45 (green). Centroids indicate selected cells for each channel.**
 
@@ -45,5 +45,5 @@ Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mo
 
 Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections of segmented cells.
 
-![image5](https://user-images.githubusercontent.com/51902642/140004921-d4a03d2a-d565-4c75-bd14-09fff26184fb.png)
+![image5](https://github.com/labsyspharm/minerva_analysis/assets/51902642/717e9b1d-864f-4d3a-abc7-16196cf8b5ae)
 
