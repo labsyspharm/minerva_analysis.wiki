@@ -33,6 +33,16 @@ There are buttons next to 'CSV Gating' for saving and loading previous settings 
 
 **Viewing channels for Keratin (red), aSMA (blue), and CD45 (green). Gating for cells with high intensity in the CD45 channel.**
 
+### *Lasso Selection*
+
+Cells on an image can be selected or removed using the lasso spatial selection. Hold shift + left-click to draw lasso selection. Multiple lasso selections are supported. Click lasso selection button to toggle on/off and click the X button to delete the lasso selection. Click the plus/minus button to toggle additive/subtractive selections.
+
+![lasso](https://github.com/labsyspharm/minerva_analysis/assets/51902642/addfce01-9245-4e8b-9981-f8684eda7b41)
+
+GMM traces and auto-gating values are updated after lasso selections. Lasso selections and cells that are selected can be exported using the steps below.
+
+Video demonstrating lasso selection feature:
+
 ### *Multiple Channels*
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
