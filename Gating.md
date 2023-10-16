@@ -33,16 +33,6 @@ There are buttons next to 'CSV Gating' for saving and loading previous settings 
 
 **Viewing channels for Keratin (red), aSMA (blue), and CD45 (green). Gating for cells with high intensity in the CD45 channel.**
 
-### *Lasso Selection*
-
-Cells on an image can be selected or removed using the lasso spatial selection. Hold shift + left-click to draw lasso selection. Multiple lasso selections are supported. Click lasso selection button to toggle on/off and click the X button to delete the lasso selection. Click the plus/minus button to toggle additive/subtractive selections.
-
-![lasso](https://github.com/labsyspharm/minerva_analysis/assets/51902642/addfce01-9245-4e8b-9981-f8684eda7b41)
-
-GMM traces and auto-gating values are updated after lasso selections. Lasso selections and cells that are selected can be exported using the steps below.
-
-Video demonstrating lasso selection feature:
-
 ### *Multiple Channels*
 
 Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mode)' to visualize the cells that are selected for each channel gate.
@@ -51,9 +41,18 @@ Up to 3 channels can be used for gating segmented cells. Click 'Centroids (OR-mo
 
 **Viewing and gating channels for Keratin (red), aSMA (blue), and CD45 (green). Centroids indicate selected cells for each channel.**
 
+### *Lasso Selection*
+
+Cells on an image can be selected or removed using the lasso spatial selection. Hold shift + left-click to draw lasso selection. Multiple lasso selections are supported. Click lasso selection button to toggle on/off and click the X button to delete the lasso selection. Click the plus/minus button to toggle additive/subtractive selections.
+
+![lasso](https://github.com/labsyspharm/minerva_analysis/assets/51902642/addfce01-9245-4e8b-9981-f8684eda7b41)
+
+GMM traces and auto-gating values are updated after lasso selections. Lasso selections and cells that are selected can be downloaded using the steps below.
+
 ### *Download Gating Info*
 
 Download a CSV file with the selected channel gates and their respective ranges and a CSV file with the gated selections of segmented cells.
 
 ![image5](https://github.com/labsyspharm/minerva_analysis/assets/51902642/717e9b1d-864f-4d3a-abc7-16196cf8b5ae)
 
+Settings (channels, gating, lasso selections) that are downloaded can be uploaded to restore previous settings.
