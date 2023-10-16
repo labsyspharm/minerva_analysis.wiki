@@ -1,6 +1,6 @@
 Gating is an extension for 'minerva_analysis' that enables filtering of selected image channels based on the channel's intensity value range. Users can visualize the subset of segmented cells that are selected based on the channel filters and export the list to a csv file.
 
-![image1](https://user-images.githubusercontent.com/51902642/140000896-ecf6bf2f-ce60-454e-a182-f5ce51f54d77.png)
+![image1](https://github.com/labsyspharm/minerva_analysis/assets/51902642/14f171f3-3978-49b4-93bb-1f45057db386)
 
 ## Installation
 
